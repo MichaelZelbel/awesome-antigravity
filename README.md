@@ -160,6 +160,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [jiangnanquan/agy-meme](https://github.com/jiangnanquan/agy-meme) - Reaction stickers in the Antigravity 2.0 chat, with a picker in the input box.
 - [jiangnanquan/agy-desktop-exo](https://github.com/jiangnanquan/agy-desktop-exo) - Patches Antigravity 2.0 for a wider chat layout, Office and EPUB previews in the sidebar, and a Simplified Chinese interface.
 - [Wlaeg/antigravity-pet](https://github.com/Wlaeg/antigravity-pet) - Pixel pet on your Windows or Mac desktop that shows what the agent is doing. Click it to jump to that conversation (`IDE`).
+- [Arnav8452/atom](https://github.com/Arnav8452/atom) - Pixel mascot on the Antigravity 2.0 prompt bar and in the CLI status line that shows what the agent is doing, gets moody, and naps when the model's quota runs out (`CLI`).
 - [lukeinx/agy-remote-wecom](https://github.com/lukeinx/agy-remote-wecom) - Control Antigravity CLI sessions on your Mac from WeCom on your phone: resume sessions, send files, approve tool calls. Chinese interface (`CLI`).
 - [yuanwansi/antigravity-zh-cn](https://github.com/yuanwansi/antigravity-zh-cn) - Translates the Antigravity 2.0 interface into Simplified Chinese by patching the app, and restores the original from a backup.
 - [GHSaiMo/antigravity-mobile](https://github.com/GHSaiMo/antigravity-mobile) - Multigravity: watch and approve your Antigravity sessions from an iPhone, an Android phone or a browser, through a small gateway on your computer (`CLI` `IDE`).
