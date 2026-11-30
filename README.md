@@ -146,6 +146,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 
 - [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) - Blocks destructive Git and file commands before the agent runs them. Supports Antigravity CLI.
 - [google/mantis](https://github.com/google/mantis) - Google's toolkit for agents that find, reproduce and patch vulnerabilities.
+- [q18270781127-ai/agy-guard](https://github.com/q18270781127-ai/agy-guard) - Local `PreToolUse` hook, MCP server and CLI that blocks destructive shell commands and out-of-workspace writes, snapshots files before edits so you can diff and restore them, and audits installed plugins offline (`CLI` `IDE`).
 
 ## Running several agents
 
