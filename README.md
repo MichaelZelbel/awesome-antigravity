@@ -140,6 +140,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [qiudai0627/agy-usage](https://github.com/qiudai0627/agy-usage) - Local web dashboard, macOS menu bar pill, Windows widget and terminal status line showing separate Gemini and Claude/GPT 5-hour and 7-day quotas and reset times (`CLI` `IDE`).
 - [QufuLabs/qufu-antigravity-monitor](https://github.com/QufuLabs/qufu-antigravity-monitor) - Local quota monitor for Antigravity 2.0 Desktop showing Gemini and Claude/GPT 5-hour and weekly limits with live countdowns. Runs `agy -p "/usage"` (zero tokens) as an MCP App side/global panel, with an optional borderless Windows topbar widget that matches your Antigravity theme.
 - [Bileneret/context-lens](https://github.com/Bileneret/context-lens) - Read-only MCP App (`ui://`) for Antigravity 2.0 that tracks compaction budget vs. native window, 5-category token breakdown (`node:sqlite` with `transcript.jsonl` fallback), and prompt cache hit rates with 0 prompt tokens (`visibility: ["app"]`), no open ports, and one-click context summary attachment.
+- [xzha0637-design/token-tracker](https://github.com/xzha0637-design/token-tracker) - Read-only MCP App for Antigravity 2.0 and CLI (`statusLine`) tracking per-model tokens, prompt cache TTL, 10-category context breakdown, single-step spikes, and one-click OpenAI Codex to Antigravity workspace migration, with zero-token `/context`, `/token-usage`, and `/codex` hooks (`CLI`).
 
 ## Safety
 
