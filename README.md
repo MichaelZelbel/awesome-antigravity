@@ -83,7 +83,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [Pranav-Nexus/antigravity-skill-porter](https://github.com/Pranav-Nexus/antigravity-skill-porter) - Converts skills written for Claude Code or Cursor into Antigravity plugins: swaps the tool names, reads `GEMINI.md` and `AGENTS.md`, adds the `plugin.json`.
 - [zColdWater/omniforge-skills](https://github.com/zColdWater/omniforge-skills) - 50 read-only checks to run before a launch: web and Supabase security, email DNS records, domain and trademark lookups (`CLI`).
 - [Aident Loadout](https://aident.ai) - Hosted service that gives an agent 400+ ready-made skills and the apps you connect once, through an MCP server, a CLI or an [Agent Skill](https://github.com/Aident-AI/aident-skill). Closed source, pay-as-you-go.
-- [Antigravity Skills](https://antigravityskills.com/skills) - Web directory of agent skill pages with install guides; independent and closed source, free to browse, downloads need a Google account and are paid after the first one.
+- [Antigravity Skills](https://antigravityskills.com/skills) - Hosted directory of Antigravity skills. Closed source, needs a Google account and is paid after the first download.
 
 ## Single skills worth installing
 
@@ -95,7 +95,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [klingai-dev/antigravity-plugin](https://github.com/klingai-dev/antigravity-plugin) - Kling's own plugin for making images and videos through its hosted MCP server. Needs a Kling account (`CLI`).
 - [ParkerHwang/OpenSocrates](https://github.com/ParkerHwang/OpenSocrates) - Reasoning procedures for checking assumptions, comparing options and weighing evidence. Installs a rule and a skill.
 - [krutytskyi/kissmypost-gemini](https://github.com/krutytskyi/kissmypost-gemini) - Reddit audience data for the agent: which subreddits fit, when to post, where your brand is mentioned. Runs on KissMyPost's hosted server and needs a free account with daily limits.
-- [ultrafastmov/ultrafast](https://github.com/ultrafastmov/ultrafast) - Makes and edits videos as JSON documents rendered on your own GPU: a skill and a local MCP server to check them, look at frames, review the text and export MP4, ProRes, WebM or GIF. Open source (`CLI`).
+- [ultrafastmov/ultrafast](https://github.com/ultrafastmov/ultrafast) - Lets an agent make videos on your GPU (`CLI`).
 
 ## Spec-driven development
 
@@ -135,19 +135,20 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [vladsboev-web/chat_tokens](https://github.com/vladsboev-web/chat_tokens) - Side panel for Antigravity 2.0 that shows how full the context is and offers a one-click handoff prompt, plus a `/ctx` command that costs no tokens.
 - [vladsboev-web/ContextRing](https://github.com/vladsboev-web/ContextRing) - macOS ring and menu bar monitor for how full the context of Antigravity 2.0 is, with 24-hour and 7-day stats. Reads local files only.
 - [Staaaying/ag-vario](https://github.com/Staaaying/ag-vario) - Read-only macOS overlay for Antigravity 2.0 with tokens, context, subagents and quota for each pane, and a 30-day usage heatmap.
-- [Antigravity Reset](https://antigravityreset.com/) - Hosted website for public quota reset announcements and source-linked history; does not read personal quotas. No public code repository linked.
-- [gravity-hud](https://github.com/sb1733831438-maker/gravity-hud) - Status line for the Antigravity CLI with context and quota bars, plus tools, subagents and todos parsed incrementally from the session transcript (`CLI`).
-- [qiudai0627/agy-usage](https://github.com/qiudai0627/agy-usage) - Local web dashboard, macOS menu bar pill, Windows widget and terminal status line showing separate Gemini and Claude/GPT 5-hour and 7-day quotas and reset times (`CLI` `IDE`).
-- [QufuLabs/qufu-antigravity-monitor](https://github.com/QufuLabs/qufu-antigravity-monitor) - Local quota monitor for Antigravity 2.0 Desktop showing Gemini and Claude/GPT 5-hour and weekly limits with live countdowns. Runs `agy -p "/usage"` (zero tokens) as an MCP App side/global panel, with an optional borderless Windows topbar widget that matches your Antigravity theme.
-- [Bileneret/context-lens](https://github.com/Bileneret/context-lens) - Read-only MCP App (`ui://`) for Antigravity 2.0 that tracks compaction budget vs. native window, 5-category token breakdown (`node:sqlite` with `transcript.jsonl` fallback), and prompt cache hit rates with 0 prompt tokens (`visibility: ["app"]`), no open ports, and one-click context summary attachment.
-- [xzha0637-design/token-tracker](https://github.com/xzha0637-design/token-tracker) - Read-only MCP App for Antigravity 2.0 and CLI (`statusLine`) tracking per-model tokens, prompt cache TTL, 10-category context breakdown, single-step spikes, and one-click OpenAI Codex to Antigravity workspace migration, with zero-token `/context`, `/token-usage`, and `/codex` hooks (`CLI`).
-- [GabrielCabrera/agy-hud](https://github.com/GabrielCabrera/agy-hud) - Single-line status bar and dynamic terminal title for the Antigravity CLI in Bash 3.2+ and `jq` (macOS and Linux), showing agent state, context window and prompt cache hit rate, family-aware 5-hour and weekly quota pools, and cached Git branch status (`CLI`).
+- [Antigravity Reset](https://antigravityreset.com/) - Hosted history of public quota-reset announcements.
+- [sb1733831438-maker/gravity-hud](https://github.com/sb1733831438-maker/gravity-hud) - Shows agent activity, context and quota in the Antigravity CLI status line (`CLI`).
+- [qiudai0627/agy-usage](https://github.com/qiudai0627/agy-usage) - Shows Antigravity quota use and reset times in local dashboards and status lines (`CLI` `IDE`).
+- [QufuLabs/qufu-antigravity-monitor](https://github.com/QufuLabs/qufu-antigravity-monitor) - Shows Antigravity quota use and reset times in a local desktop panel (`IDE`).
+- [Bileneret/context-lens](https://github.com/Bileneret/context-lens) - Shows Antigravity context use and prompt-cache rates in a local panel (`IDE`).
+- [xzha0637-design/token-tracker](https://github.com/xzha0637-design/token-tracker) - Shows Antigravity token and context use in a local panel (`CLI` `IDE`).
+- [GabrielCabrera/agy-hud](https://github.com/GabrielCabrera/agy-hud) - Shows Antigravity activity, context and quota in the CLI status line (`CLI`).
 
 ## Safety
 
 - [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) - Blocks destructive Git and file commands before the agent runs them. Supports Antigravity CLI.
 - [google/mantis](https://github.com/google/mantis) - Google's toolkit for agents that find, reproduce and patch vulnerabilities.
-- [q18270781127-ai/agy-guard](https://github.com/q18270781127-ai/agy-guard) - Local `PreToolUse` hook, MCP server and CLI that blocks destructive shell commands and out-of-workspace writes, snapshots files before edits so you can diff and restore them, and audits installed plugins offline (`CLI` `IDE`).
+- [q18270781127-ai/agy-guard](https://github.com/q18270781127-ai/agy-guard) - Blocks destructive Antigravity actions and keeps local restore points (`CLI` `IDE`).
+- [CQR-Cybersecurity-LLC/insomnia-mcp](https://github.com/CQR-Cybersecurity-LLC/insomnia-mcp) - Security scanning tools for Antigravity.
 
 ## Running several agents
 
@@ -170,7 +171,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [jiangnanquan/agy-meme](https://github.com/jiangnanquan/agy-meme) - Reaction stickers in the Antigravity 2.0 chat, with a picker in the input box.
 - [jiangnanquan/agy-desktop-exo](https://github.com/jiangnanquan/agy-desktop-exo) - Patches Antigravity 2.0 for a wider chat layout, Office and EPUB previews in the sidebar, and a Simplified Chinese interface.
 - [Wlaeg/antigravity-pet](https://github.com/Wlaeg/antigravity-pet) - Pixel pet on your Windows or Mac desktop that shows what the agent is doing. Click it to jump to that conversation (`IDE`).
-- [Arnav8452/atom](https://github.com/Arnav8452/atom) - Pixel mascot on the Antigravity 2.0 prompt bar and in the CLI status line that shows what the agent is doing, gets moody, and naps when the model's quota runs out (`CLI`).
+- [Arnav8452/atom](https://github.com/Arnav8452/atom) - Adds a pixel mascot that shows Antigravity activity and quota status (`CLI` `IDE`).
 - [lukeinx/agy-remote-wecom](https://github.com/lukeinx/agy-remote-wecom) - Control Antigravity CLI sessions on your Mac from WeCom on your phone: resume sessions, send files, approve tool calls. Chinese interface (`CLI`).
 - [yuanwansi/antigravity-zh-cn](https://github.com/yuanwansi/antigravity-zh-cn) - Translates the Antigravity 2.0 interface into Simplified Chinese by patching the app, and restores the original from a backup.
 - [GHSaiMo/antigravity-mobile](https://github.com/GHSaiMo/antigravity-mobile) - Multigravity: watch and approve your Antigravity sessions from an iPhone, an Android phone or a browser, through a small gateway on your computer (`CLI` `IDE`).
@@ -194,7 +195,7 @@ Compiled on 2026-09-21 from the most discussed threads on Google's own [issue tr
 
 ### Where skills, rules, plugins and MCP settings go
 
-- [Insomnia Security Plugin & Skill](https://github.com/CQR-Cybersecurity-LLC/insomnia-mcp) - Claude Code / Cursor / Antigravity security plugin & MCP server delivering 160 SAST/taint, live secret validation, SCA/SBOM, Web DAST, OSINT, and 21,100+ 1-Day CVE verification tools (`https://mcp.insom.ai/mcp`, 50 free credits).
+
 - [Summary: Where does Antigravity look for configurations?](https://atamel.dev/posts/2026/08-21_where_agy_configuration_summary/) - Mete Atamel's one-page map of the folders for skills, MCP servers, rules, workflows, hooks, sidecars, agents and plugins in Antigravity 2.0, the CLI and the IDE.
 - [Where does Antigravity look for Agent Skills?](https://atamel.dev/posts/2026/07-01_where_agy_agent_skills/) - His experiments on which skill folders each of the three products reads, with a recommendation on where to install skills.
 - [Where does Antigravity look for Rules and Workflows?](https://atamel.dev/posts/2026/07-13_where_agy_rules_workflows/) - The workspace and global folders for rules and workflows, and how far each of the three products supports them.
