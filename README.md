@@ -135,6 +135,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [vladsboev-web/ContextRing](https://github.com/vladsboev-web/ContextRing) - macOS ring and menu bar monitor for how full the context of Antigravity 2.0 is, with 24-hour and 7-day stats. Reads local files only.
 - [Staaaying/ag-vario](https://github.com/Staaaying/ag-vario) - Read-only macOS overlay for Antigravity 2.0 with tokens, context, subagents and quota for each pane, and a 30-day usage heatmap.
 - [Antigravity Reset](https://antigravityreset.com/) - Hosted website for public quota reset announcements and source-linked history; does not read personal quotas. No public code repository linked.
+- [gravity-hud](https://github.com/sb1733831438-maker/gravity-hud) - Status line for the Antigravity CLI with context and quota bars, plus tools, subagents and todos parsed incrementally from the session transcript (`CLI`).
 
 ## Safety
 
