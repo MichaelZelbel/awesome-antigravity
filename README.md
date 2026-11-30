@@ -137,6 +137,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [Antigravity Reset](https://antigravityreset.com/) - Hosted website for public quota reset announcements and source-linked history; does not read personal quotas. No public code repository linked.
 - [gravity-hud](https://github.com/sb1733831438-maker/gravity-hud) - Status line for the Antigravity CLI with context and quota bars, plus tools, subagents and todos parsed incrementally from the session transcript (`CLI`).
 - [qiudai0627/agy-usage](https://github.com/qiudai0627/agy-usage) - Local web dashboard, macOS menu bar pill, Windows widget and terminal status line showing separate Gemini and Claude/GPT 5-hour and 7-day quotas and reset times (`CLI` `IDE`).
+- [QufuLabs/qufu-antigravity-monitor](https://github.com/QufuLabs/qufu-antigravity-monitor) - Local quota monitor for Antigravity 2.0 Desktop showing Gemini and Claude/GPT 5-hour and weekly limits with live countdowns. Runs `agy -p "/usage"` (zero tokens) as an MCP App side/global panel, with an optional borderless Windows topbar widget that matches your Antigravity theme.
 
 ## Safety
 
