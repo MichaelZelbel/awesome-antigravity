@@ -136,6 +136,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [Staaaying/ag-vario](https://github.com/Staaaying/ag-vario) - Read-only macOS overlay for Antigravity 2.0 with tokens, context, subagents and quota for each pane, and a 30-day usage heatmap.
 - [Antigravity Reset](https://antigravityreset.com/) - Hosted website for public quota reset announcements and source-linked history; does not read personal quotas. No public code repository linked.
 - [gravity-hud](https://github.com/sb1733831438-maker/gravity-hud) - Status line for the Antigravity CLI with context and quota bars, plus tools, subagents and todos parsed incrementally from the session transcript (`CLI`).
+- [qiudai0627/agy-usage](https://github.com/qiudai0627/agy-usage) - Local web dashboard, macOS menu bar pill, Windows widget and terminal status line showing separate Gemini and Claude/GPT 5-hour and 7-day quotas and reset times (`CLI` `IDE`).
 
 ## Safety
 
