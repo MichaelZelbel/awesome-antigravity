@@ -192,6 +192,7 @@ Compiled on 2026-09-21 from the most discussed threads on Google's own [issue tr
 
 - [ykdojo/antigravity-cli-tips](https://github.com/ykdojo/antigravity-cli-tips) - Practical tips for the Antigravity CLI (`agy`) by YK Sugi of CS Dojo: aliases, a custom status line, an agent-run development cycle.
 - [The unofficial Antigravity guide](https://github.com/MichaelZelbel/awesome-antigravity/blob/main/ANTIGRAVITY_GUIDE.md) - Setup, core concepts and working habits. Lives in this repository.
+- [Antigravity Ban](https://antigravityban.com) - Independent bilingual reference on Antigravity bans, section 6 of the terms, 403 notices and appeals, with dated primary sources.
 
 ### Where skills, rules, plugins and MCP settings go
 
