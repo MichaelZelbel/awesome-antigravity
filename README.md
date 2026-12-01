@@ -142,6 +142,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [Bileneret/context-lens](https://github.com/Bileneret/context-lens) - Shows Antigravity context use and prompt-cache rates in a local panel (`IDE`).
 - [xzha0637-design/token-tracker](https://github.com/xzha0637-design/token-tracker) - Shows Antigravity token and context use in a local panel (`CLI` `IDE`).
 - [GabrielCabrera/agy-hud](https://github.com/GabrielCabrera/agy-hud) - Shows Antigravity activity, context and quota in the CLI status line (`CLI`).
+- [GeminiReset](https://geminireset.com/history/) - Tracks team-announced Gemini quota resets for Google Antigravity, with timestamps, affected models and links to the original announcements.
 
 ## Safety
 
