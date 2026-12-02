@@ -1,11 +1,11 @@
 # Link check
 
-Last run: 2026-11-01 (UTC).
+Last run: 2026-12-02 (UTC).
 
 Scope: every web link and every link to a file in the Markdown files at the top of this repository (ANTIGRAVITY_GUIDE.md, README.md, contributing.md). A machine opened each one with a browser-like request. This is a link review, not an installation or runtime test of the projects.
 
-- Web links opened: 114
-- Answered normally: 111
+- Web links opened: 156
+- Answered normally: 153
 - Dead or not answering: 1
 - Refused the machine, needs a look by a person: 2
 - Links to files in this repository that do not exist: 0
