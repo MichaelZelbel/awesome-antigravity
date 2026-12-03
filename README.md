@@ -112,6 +112,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [cerredz/vidbyte-memory](https://github.com/cerredz/vidbyte-memory) - Turns each correction into a fact the agent loads, a test where one can be written, and a Git commit (`CLI`).
 - [minyaozhu/work-plan](https://github.com/minyaozhu/work-plan) - Keeps a task plan, handoffs between chats and project memory in a local database, and warns when two chats edit the same files (`IDE`).
 - [AncientiCe/palace-rs](https://github.com/AncientiCe/palace-rs) - Local memory for coding agents in one program and one SQLite file, with local embeddings and keyword plus vector search (`IDE`).
+- [Riho-He/antigravity-compaction-guard](https://github.com/Riho-He/antigravity-compaction-guard) - Zero-dependency Python 3.9+ context watchdog and SHA-256 revision-pinned `/handoff` session relay that alerts before 260k/300k TTFT latency cliffs and 30-minute KV-cache drops, with crash-safe successor reconciliation and a read-only local log benchmark (`IDE`).
 
 ## Code intelligence
 
