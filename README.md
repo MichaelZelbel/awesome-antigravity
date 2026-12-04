@@ -162,6 +162,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [Tesseract](https://tesseract.dev) - Desktop app for macOS, Windows and Linux that runs the Antigravity CLI and 13 other coding agent frameworks in one window, a different one in each conversation. Closed source, free (`CLI`).
 - [jaon13/agent-plugins](https://github.com/jaon13/agent-plugins) - Antigravity plugins that lock modules so parallel sessions do not edit the same code, with .NET and Rust build rules and a side panel.
 - [TardisBooo/antigravity-codex-orchestrator](https://github.com/TardisBooo/antigravity-codex-orchestrator) - Codex Direct Relay: hand a coding task from Antigravity to the Codex CLI, read-only by default, and get a summary of the changes back (`CLI`).
+- [gerdr-dev/gerdr](https://github.com/gerdr-dev/gerdr) - Desktop, browser and phone GUI that runs the Antigravity CLI over ACP (`agy acp`) next to Claude Code, Codex and Gemini CLI, in splits and tabs. MIT (`CLI`).
 
 ## Fixes and quality of life
 
