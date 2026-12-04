@@ -175,6 +175,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [lukeinx/agy-remote-wecom](https://github.com/lukeinx/agy-remote-wecom) - Control Antigravity CLI sessions on your Mac from WeCom on your phone: resume sessions, send files, approve tool calls. Chinese interface (`CLI`).
 - [yuanwansi/antigravity-zh-cn](https://github.com/yuanwansi/antigravity-zh-cn) - Translates the Antigravity 2.0 interface into Simplified Chinese by patching the app, and restores the original from a backup.
 - [GHSaiMo/antigravity-mobile](https://github.com/GHSaiMo/antigravity-mobile) - Multigravity: watch and approve your Antigravity sessions from an iPhone, an Android phone or a browser, through a small gateway on your computer (`CLI` `IDE`).
+- [isdou/antigravity-isdou-theme](https://github.com/isdou/antigravity-isdou-theme) - Restyles Antigravity 2.0 via local CDP without patching app files, adding light and dark themes, Simplified Chinese localization, a 5-hour/weekly quota HUD, a UI asset library and a skill token auditor.
 
 ## Known CLI problems
 
