@@ -142,7 +142,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [Bileneret/context-lens](https://github.com/Bileneret/context-lens) - Shows Antigravity context use and prompt-cache rates in a local panel (`IDE`).
 - [xzha0637-design/token-tracker](https://github.com/xzha0637-design/token-tracker) - Shows Antigravity token and context use in a local panel (`CLI` `IDE`).
 - [GabrielCabrera/agy-hud](https://github.com/GabrielCabrera/agy-hud) - Shows Antigravity activity, context and quota in the CLI status line (`CLI`).
-- [AI Usage Menu](https://github.com/navbuildz/ai-usage-menu) - macOS menu bar and Dock app that shows the Antigravity 5-hour and weekly quota for both model groups next to Claude Code and Codex, read from the `agy` `/usage` command.
+- [AI Usage Menu](https://github.com/navbuildz/ai-usage-menu) - macOS menu bar and Dock app that shows the Antigravity 5-hour and weekly quota for both model groups next to Claude Code and Codex, read from the `agy` `/usage` command (`CLI`).
 
 ## Safety
 
