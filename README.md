@@ -184,6 +184,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [GHSaiMo/antigravity-mobile](https://github.com/GHSaiMo/antigravity-mobile) - Multigravity: watch and approve your Antigravity sessions from an iPhone, an Android phone or a browser, through a small gateway on your computer (`CLI` `IDE`).
 - [loginov-kirill/antigravity-remote](https://github.com/loginov-kirill/antigravity-remote) - Native SwiftUI iOS, Apple Watch and macOS notch HUD companion to watch sessions, approve tool calls, switch models and preview localhost ports through a local Mac bridge (`IDE`).
 - [RickyL-2000/local-html-preview](https://github.com/RickyL-2000/local-html-preview) - Renders any local HTML file and its relative CSS, JS, images and audio or video in the Antigravity 2.0 side panel instead of opening the HTML source.
+- [isdou/antigravity-isdou-theme](https://github.com/isdou/antigravity-isdou-theme) - Restyles Antigravity 2.0 via local CDP without patching app files, adding light and dark themes, Simplified Chinese localization, a 5-hour/weekly quota HUD, a UI asset library and a skill token auditor.
 
 ## Known CLI problems
 
