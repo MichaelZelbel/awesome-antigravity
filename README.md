@@ -97,6 +97,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [ParkerHwang/OpenSocrates](https://github.com/ParkerHwang/OpenSocrates) - Reasoning procedures for checking assumptions, comparing options and weighing evidence. Installs a rule and a skill.
 - [krutytskyi/kissmypost-gemini](https://github.com/krutytskyi/kissmypost-gemini) - Reddit audience data for the agent: which subreddits fit, when to post, where your brand is mentioned. Runs on KissMyPost's hosted server and needs a free account with daily limits.
 - [ultrafastmov/ultrafast](https://github.com/ultrafastmov/ultrafast) - Lets an agent make videos on your GPU (`CLI`).
+- [jimmypeng-ai/antigravity-setup](https://github.com/jimmypeng-ai/antigravity-setup) - Read-only Python 3 preflight script and Agent Skill for diagnosing IPv4/IPv6 egress mismatches, TUN routing, stale endpoint env vars, app installation, and official account/subscription status.
 
 ## Spec-driven development
 
