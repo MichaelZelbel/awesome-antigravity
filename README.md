@@ -100,6 +100,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [krutytskyi/kissmypost-gemini](https://github.com/krutytskyi/kissmypost-gemini) - Reddit audience data for the agent: which subreddits fit, when to post, where your brand is mentioned. Runs on KissMyPost's hosted server and needs a free account with daily limits.
 - [ultrafastmov/ultrafast](https://github.com/ultrafastmov/ultrafast) - Lets an agent make videos on your GPU (`CLI`).
 - [jimmypeng-ai/antigravity-setup](https://github.com/jimmypeng-ai/antigravity-setup) - Read-only setup checks for Antigravity network, sign-in and installation problems.
+- [LogBrewCo/observability](https://github.com/LogBrewCo/observability) - Plugin with 4 skills to debug a production error from its logs and traces, add error tracking, read product analytics and check a release. Runs on LogBrew's hosted MCP server and needs a LogBrew account, which has a free tier (`CLI`).
 
 ## Spec-driven development
 
