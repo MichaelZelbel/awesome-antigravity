@@ -125,6 +125,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [jaon13/code-xray](https://github.com/jaon13/code-xray) - Local symbol index, clone detector and MCP server for C#, XAML, Rust, TypeScript, JavaScript, Svelte and Python.
 - [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) - Lets the agent batch searches, outline symbols, edit several files and run checks in one step, so a task takes fewer turns and tokens (`CLI` `IDE`).
 - [gurodino/code-atlas](https://github.com/gurodino/code-atlas) - Zero-dependency Python analyzer and Antigravity plugin that renders interactive HTML5 dependency graphs, PR blast-radius checks, circular import cycles and architecture health scorecards (`CLI` `IDE`).
+- [Lacuna Research MCP](https://github.com/tiptreesystems/lacuna-research-mcp) - Searches a map of machine-learning research and links code repositories to the papers they implement (`CLI` `IDE`).
 
 ## Quota and usage monitors
 
