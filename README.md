@@ -242,6 +242,7 @@ Compiled on 2026-09-21 from the most discussed threads on Google's own [issue tr
 
 - [ZhangYu-zjut/awesome-Antigravity](https://github.com/ZhangYu-zjut/awesome-Antigravity) - A guide-style list with a focus on tuning agents and rate limits.
 - [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) - Written for Claude, but most of these skills load in Antigravity unchanged.
+- [biTQ-m/awesome-antigravity-plugins](https://github.com/biTQ-m/awesome-antigravity-plugins) - Bilingual (English and Chinese) directory of `plugin.json` bundles, UI sidecars, MCP apps, desktop HUDs, CLI statuslines and Marketplace extensions.
 
 ## Community
 
