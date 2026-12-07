@@ -150,6 +150,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [GabrielCabrera/agy-hud](https://github.com/GabrielCabrera/agy-hud) - Shows Antigravity activity, context and quota in the CLI status line (`CLI`).
 - [wycocoyu/agy-context-dashboard](https://github.com/wycocoyu/agy-context-dashboard) - Local dashboard for Antigravity 2.0, IDE and CLI showing context window breakdown, token usage, prompt-cache hit rate, 5-hour and weekly quotas, and optional UI localization without modifying `app.asar` (`CLI` `IDE`).
 - [AI Usage Menu](https://github.com/navbuildz/ai-usage-menu) - macOS menu bar and Dock app that shows the Antigravity 5-hour and weekly quota for both model groups next to Claude Code and Codex, read from the `agy` `/usage` command (`CLI`).
+- [GeminiReset](https://geminireset.com/history/) - Tracks team-announced Gemini quota resets for Google Antigravity, with timestamps, affected models and links to the original announcements.
 
 ## Safety
 
