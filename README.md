@@ -136,6 +136,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [vladsboev-web/ContextRing](https://github.com/vladsboev-web/ContextRing) - macOS ring and menu bar monitor for how full the context of Antigravity 2.0 is, with 24-hour and 7-day stats. Reads local files only.
 - [Staaaying/ag-vario](https://github.com/Staaaying/ag-vario) - Read-only macOS overlay for Antigravity 2.0 with tokens, context, subagents and quota for each pane, and a 30-day usage heatmap.
 - [Antigravity Reset](https://antigravityreset.com/) - Hosted history of public quota-reset announcements.
+- [NileDD/antigravity-resets](https://github.com/NileDD/antigravity-resets) - Open-source bilingual web observatory (reset-antigravity.com) tracking Google Antigravity global quota resets with source links, a 90-day pulse, RSS feed, and email alerts.
 - [sb1733831438-maker/gravity-hud](https://github.com/sb1733831438-maker/gravity-hud) - Shows agent activity, context and quota in the Antigravity CLI status line (`CLI`).
 - [qiudai0627/agy-usage](https://github.com/qiudai0627/agy-usage) - Shows Antigravity quota use and reset times in local dashboards and status lines (`CLI` `IDE`).
 - [QufuLabs/qufu-antigravity-monitor](https://github.com/QufuLabs/qufu-antigravity-monitor) - Shows Antigravity quota use and reset times in a local desktop panel (`IDE`).
