@@ -115,6 +115,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [minyaozhu/work-plan](https://github.com/minyaozhu/work-plan) - Keeps a task plan, handoffs between chats and project memory in a local database, and warns when two chats edit the same files (`IDE`).
 - [AncientiCe/palace-rs](https://github.com/AncientiCe/palace-rs) - Local memory for coding agents in one program and one SQLite file, with local embeddings and keyword plus vector search (`IDE`).
 - [WiseYaroslav28/antigravity-features-v2](https://github.com/WiseYaroslav28/antigravity-features-v2) - Local 4-layer cross-chat memory & MCP toolkit for Antigravity 2.0 (SQLite FTS5 BM25+, 3ms file/symbol relation graph, opt-in offline ONNX vectors, BYOK `gemini-decision-1` 0-output-token MCP tool, <4ms Context X-Ray, bookmarks, and 12-language UI; Windows/macOS/Linux, MIT) (`IDE`).
+- [Riho-He/antigravity-compaction-guard](https://github.com/Riho-He/antigravity-compaction-guard) - Zero-dependency Python 3.9+ context watchdog and SHA-256 revision-pinned `/handoff` session relay that alerts before 260k/300k TTFT latency cliffs and 30-minute KV-cache drops, with crash-safe successor reconciliation and a read-only local log benchmark (`IDE`).
 
 ## Code intelligence
 
