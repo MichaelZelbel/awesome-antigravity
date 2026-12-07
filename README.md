@@ -113,6 +113,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [cerredz/vidbyte-memory](https://github.com/cerredz/vidbyte-memory) - Turns each correction into a fact the agent loads, a test where one can be written, and a Git commit (`CLI`).
 - [minyaozhu/work-plan](https://github.com/minyaozhu/work-plan) - Keeps a task plan, handoffs between chats and project memory in a local database, and warns when two chats edit the same files (`IDE`).
 - [AncientiCe/palace-rs](https://github.com/AncientiCe/palace-rs) - Local memory for coding agents in one program and one SQLite file, with local embeddings and keyword plus vector search (`IDE`).
+- [WiseYaroslav28/antigravity-features-v2](https://github.com/WiseYaroslav28/antigravity-features-v2) - Local 4-layer cross-chat memory & MCP toolkit for Antigravity 2.0 (SQLite FTS5 BM25+, 3ms file/symbol relation graph, opt-in offline ONNX vectors, BYOK `gemini-decision-1` 0-output-token MCP tool, <4ms Context X-Ray, bookmarks, and 12-language UI; Windows/macOS/Linux, MIT) (`IDE`).
 
 ## Code intelligence
 
