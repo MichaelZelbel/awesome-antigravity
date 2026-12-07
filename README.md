@@ -183,6 +183,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [yuanwansi/antigravity-zh-cn](https://github.com/yuanwansi/antigravity-zh-cn) - Translates the Antigravity 2.0 interface into Simplified Chinese by patching the app, and restores the original from a backup.
 - [GHSaiMo/antigravity-mobile](https://github.com/GHSaiMo/antigravity-mobile) - Multigravity: watch and approve your Antigravity sessions from an iPhone, an Android phone or a browser, through a small gateway on your computer (`CLI` `IDE`).
 - [loginov-kirill/antigravity-remote](https://github.com/loginov-kirill/antigravity-remote) - Native SwiftUI iOS, Apple Watch and macOS notch HUD companion to watch sessions, approve tool calls, switch models and preview localhost ports through a local Mac bridge (`IDE`).
+- [RickyL-2000/local-html-preview](https://github.com/RickyL-2000/local-html-preview) - Renders any local HTML file and its relative CSS, JS, images and audio or video in the Antigravity 2.0 side panel instead of opening the HTML source.
 
 ## Known CLI problems
 
