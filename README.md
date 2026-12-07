@@ -171,6 +171,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [jaon13/agent-plugins](https://github.com/jaon13/agent-plugins) - Antigravity plugins that lock modules so parallel sessions do not edit the same code, with .NET and Rust build rules and a side panel.
 - [TardisBooo/antigravity-codex-orchestrator](https://github.com/TardisBooo/antigravity-codex-orchestrator) - Codex Direct Relay: hand a coding task from Antigravity to the Codex CLI, read-only by default, and get a summary of the changes back (`CLI`).
 - [arturious/tmux-agy-hatch](https://github.com/arturious/tmux-agy-hatch) - tmux plugin that opens each Antigravity CLI session as a window per project, with an fzf picker showing which are working, waiting or idle, saved conversations to resume, and a bell on the window that needs you (`CLI`).
+- [gerdr-dev/gerdr](https://github.com/gerdr-dev/gerdr) - Desktop, browser and phone GUI that runs the Antigravity CLI over ACP (`agy acp`) next to Claude Code, Codex and Gemini CLI, in splits and tabs. MIT (`CLI`).
 
 ## Fixes and quality of life
 
