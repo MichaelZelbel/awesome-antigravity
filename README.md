@@ -85,6 +85,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [sipki-tech/antigravity-meta-plugin-kit](https://github.com/sipki-tech/antigravity-meta-plugin-kit) - Toolkit for building and checking Antigravity plugins (`CLI`, `IDE`).
 - [sipki-tech/antigravity-migrate-kit](https://github.com/sipki-tech/antigravity-migrate-kit) - Migrates Claude Code setups to Antigravity with a sandbox and rollback (`CLI`, `IDE`).
 - [zColdWater/omniforge-skills](https://github.com/zColdWater/omniforge-skills) - 50 read-only checks to run before a launch: web and Supabase security, email DNS records, domain and trademark lookups (`CLI`).
+- [sightradar-hq/sightradar-skills](https://github.com/sightradar-hq/sightradar-skills) - Seven face recognition skills: find a person's photos from one selfie, compare two faces, detect faces, bulk-index galleries and delete face data. They call the SightRadar API, which needs an account and is paid per photo after free starting credit.
 - [Aident Loadout](https://aident.ai) - Hosted service that gives an agent 400+ ready-made skills and the apps you connect once, through an MCP server, a CLI or an [Agent Skill](https://github.com/Aident-AI/aident-skill). Closed source, pay-as-you-go.
 - [Antigravity Skills](https://antigravityskills.com/skills) - Hosted directory of Antigravity skills. Closed source, needs a Google account and is paid after the first download.
 
