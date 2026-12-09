@@ -161,6 +161,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [google/mantis](https://github.com/google/mantis) - Google's toolkit for agents that find, reproduce and patch vulnerabilities.
 - [q18270781127-ai/agy-guard](https://github.com/q18270781127-ai/agy-guard) - Blocks destructive Antigravity actions and keeps local restore points (`CLI` `IDE`).
 - [CQR-Cybersecurity-LLC/insomnia-mcp](https://github.com/CQR-Cybersecurity-LLC/insomnia-mcp) - Security scanning tools for Antigravity.
+- [0xheycat/prodseal](https://github.com/0xheycat/prodseal) - Zero-dependency preflight scanner (66 rules, pre-bucket secret redaction, SARIF 2.1.0), deterministic 5-pillar readiness scorer, and CDP DOM probe for Antigravity (`CLI` `IDE`). Ships a native `plugin.json` and `skills/prodseal/SKILL.md`.
 
 ## Running several agents
 
