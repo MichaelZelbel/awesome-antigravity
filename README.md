@@ -154,6 +154,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [wycocoyu/agy-context-dashboard](https://github.com/wycocoyu/agy-context-dashboard) - Local dashboard for Antigravity context, token use and quotas (`CLI`, `IDE`).
 - [AI Usage Menu](https://github.com/navbuildz/ai-usage-menu) - macOS menu-bar monitor for Antigravity session and weekly quotas (`CLI`).
 - [GeminiReset](https://geminireset.com/history/) - Tracks public Antigravity quota-reset announcements.
+- [souhhcong/antigravity-context-intelligence](https://github.com/souhhcong/antigravity-context-intelligence) - Shows how full the context is and what fills it, with cache misses, compaction alerts, cost and quota, in a side panel, the CLI status line and an IDE status bar item. Reads local session files, so it costs no tokens (`CLI` `IDE`).
 
 ## Safety
 
