@@ -91,6 +91,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 ## Single skills worth installing
 
 - [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - Design knowledge for building interfaces that do not look generated.
+- [jangtrinh/design-os](https://github.com/jangtrinh/design-os) - Design CLI that compiles a project's tokens and components into a local design store, writes skills and /ui commands for Antigravity, and checks UI output with deterministic gates. Free, source-available (PolyForm Shield).
 - [Nanako0129/sepia](https://github.com/Nanako0129/sepia) - Rewrites prose so it stops reading as machine-written. Has a native Antigravity plugin (`CLI`).
 - [amElnagdy/delegate-skills](https://github.com/amElnagdy/delegate-skills) - Hand a task to a second coding agent, review its diff, land the commit yourself (`CLI`).
 - [strip-ai-tells](https://github.com/MichaelZelbel/teach-it-once-kit/blob/main/skills/strip-ai-tells.md) - Edits prose so it stops sounding machine-written and hands back the edited text, not a report. By the maintainer of this list. A folder ready to copy into `.agents/skills/` (Antigravity, Codex) or `.claude/skills/` (Claude Code) is [in this repository](intelligence/skills/strip-ai-tells).
