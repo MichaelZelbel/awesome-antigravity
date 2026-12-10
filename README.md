@@ -100,6 +100,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [krutytskyi/kissmypost-gemini](https://github.com/krutytskyi/kissmypost-gemini) - Reddit audience data for the agent: which subreddits fit, when to post, where your brand is mentioned. Runs on KissMyPost's hosted server and needs a free account with daily limits.
 - [ultrafastmov/ultrafast](https://github.com/ultrafastmov/ultrafast) - Lets an agent make videos on your GPU (`CLI`).
 - [jimmypeng-ai/antigravity-setup](https://github.com/jimmypeng-ai/antigravity-setup) - Read-only setup checks for Antigravity network, sign-in and installation problems.
+- [buddy/buddy-plugin](https://github.com/buddy/buddy-plugin) - Official Buddy.Works skill that lets the agent deploy apps, run pipelines and read build logs through the `bdy` CLI. [Buddy's Antigravity page](https://buddy.works/docs/ai-agents/agents/antigravity) also covers the hosted MCP server. Needs a Buddy account, paid after a 14-day trial.
 
 ## Spec-driven development
 
