@@ -100,6 +100,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [krutytskyi/kissmypost-gemini](https://github.com/krutytskyi/kissmypost-gemini) - Reddit audience data for the agent: which subreddits fit, when to post, where your brand is mentioned. Runs on KissMyPost's hosted server and needs a free account with daily limits.
 - [ultrafastmov/ultrafast](https://github.com/ultrafastmov/ultrafast) - Lets an agent make videos on your GPU (`CLI`).
 - [jimmypeng-ai/antigravity-setup](https://github.com/jimmypeng-ai/antigravity-setup) - Read-only setup checks for Antigravity network, sign-in and installation problems.
+- [henriquegpb/microkit](https://github.com/henriquegpb/microkit) - Finds missing interaction feedback in a React interface, such as buttons with no loading state or deletes with no safeguard, and fixes each gap with a component from the MicroKit shadcn registry.
 
 ## Spec-driven development
 
