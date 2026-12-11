@@ -98,6 +98,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [klingai-dev/antigravity-plugin](https://github.com/klingai-dev/antigravity-plugin) - Kling's own plugin for making images and videos through its hosted MCP server. Needs a Kling account (`CLI`).
 - [ParkerHwang/OpenSocrates](https://github.com/ParkerHwang/OpenSocrates) - Reasoning procedures for checking assumptions, comparing options and weighing evidence. Installs a rule and a skill.
 - [krutytskyi/kissmypost-gemini](https://github.com/krutytskyi/kissmypost-gemini) - Reddit audience data for the agent: which subreddits fit, when to post, where your brand is mentioned. Runs on KissMyPost's hosted server and needs a free account with daily limits.
+- [firecrawl/firecrawl-antigravity-plugin](https://github.com/firecrawl/firecrawl-antigravity-plugin) - Hosted Firecrawl MCP server and two skills: search the web, read pages as Markdown, map and crawl sites, and call [Firecrawl Alexandria](https://alexandria.firecrawl.dev/) data providers. Also in the Antigravity Marketplace. Needs a Firecrawl account; the free plan is 1,000 credits a month, no card (`CLI` `IDE`).
 - [ultrafastmov/ultrafast](https://github.com/ultrafastmov/ultrafast) - Lets an agent make videos on your GPU (`CLI`).
 - [jimmypeng-ai/antigravity-setup](https://github.com/jimmypeng-ai/antigravity-setup) - Read-only setup checks for Antigravity network, sign-in and installation problems.
 
