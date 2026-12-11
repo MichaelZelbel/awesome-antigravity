@@ -177,6 +177,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [arturious/tmux-agy-hatch](https://github.com/arturious/tmux-agy-hatch) - Runs Antigravity CLI sessions in tmux windows and shows which need attention (`CLI`).
 - [gerdr-dev/gerdr](https://github.com/gerdr-dev/gerdr) - Runs Antigravity CLI and other coding agents together in one interface (`CLI`).
 - [sipki-tech/antigravity-research-kit](https://github.com/sipki-tech/antigravity-research-kit) - Runs a research team with parallel scouts and a citation check in Antigravity (`CLI`, `IDE`).
+- [furkanyesildag/headagent](https://github.com/furkanyesildag/headagent) - Runs the Antigravity CLI as one member of a team with Claude Code, Codex and OpenCode: a lead plans, members work in their own git worktrees, and an agent from another vendor reviews the diff (`CLI`).
 
 ## Fixes and quality of life
 
