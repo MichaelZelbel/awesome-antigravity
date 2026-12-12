@@ -100,6 +100,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [krutytskyi/kissmypost-gemini](https://github.com/krutytskyi/kissmypost-gemini) - Reddit audience data for the agent: which subreddits fit, when to post, where your brand is mentioned. Runs on KissMyPost's hosted server and needs a free account with daily limits.
 - [ultrafastmov/ultrafast](https://github.com/ultrafastmov/ultrafast) - Lets an agent make videos on your GPU (`CLI`).
 - [jimmypeng-ai/antigravity-setup](https://github.com/jimmypeng-ai/antigravity-setup) - Read-only setup checks for Antigravity network, sign-in and installation problems.
+- [FlicLabs/mcpmails-mcp](https://github.com/FlicLabs/mcpmails-mcp) - Three Agent Skills (`mcpmails-physical`, `mcpmails-hyper-abm`, `mcpmails-bespoke-negotiator`) and a hosted Streamable HTTP MCP server (`https://mcpmails.com/mcp`) for sending real physical USPS mail (postcards, First-Class letters, Certified Mail with Return Receipt, checks, EDDM) and custom-domain email. Free quotes and route lookups; live mailpieces are paid per piece via Stripe or HTTP x402 Base USDC.
 
 ## Spec-driven development
 
