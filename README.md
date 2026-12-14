@@ -107,6 +107,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [FlicLabs/mcpmails-mcp](https://github.com/FlicLabs/mcpmails-mcp) - Three Agent Skills (`mcpmails-physical`, `mcpmails-hyper-abm`, `mcpmails-bespoke-negotiator`) and a hosted Streamable HTTP MCP server (`https://mcpmails.com/mcp`) for sending real physical USPS mail (postcards, First-Class letters, Certified Mail with Return Receipt, checks, EDDM) and custom-domain email. Free quotes and route lookups; live mailpieces are paid per piece via Stripe or HTTP x402 Base USDC.
 - [henriquegpb/microkit](https://github.com/henriquegpb/microkit) - Finds missing interaction feedback in a React interface, such as buttons with no loading state or deletes with no safeguard, and fixes each gap with a component from the MicroKit shadcn registry.
 - [buddy/buddy-plugin](https://github.com/buddy/buddy-plugin) - Official Buddy.Works skill that lets the agent deploy apps, run pipelines and read build logs through the `bdy` CLI. [Buddy's Antigravity page](https://buddy.works/docs/ai-agents/agents/antigravity) also covers the hosted MCP server. Needs a Buddy account, paid after a 14-day trial.
+- [LogBrewCo/observability](https://github.com/LogBrewCo/observability) - Plugin with 4 skills to debug a production error from its logs and traces, add error tracking, read product analytics and check a release. Runs on LogBrew's hosted MCP server and needs a LogBrew account, which has a free tier (`CLI`).
 
 ## Spec-driven development
 
