@@ -100,6 +100,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [krutytskyi/kissmypost-gemini](https://github.com/krutytskyi/kissmypost-gemini) - Reddit audience data for the agent: which subreddits fit, when to post, where your brand is mentioned. Runs on KissMyPost's hosted server and needs a free account with daily limits.
 - [ultrafastmov/ultrafast](https://github.com/ultrafastmov/ultrafast) - Lets an agent make videos on your GPU (`CLI`).
 - [jimmypeng-ai/antigravity-setup](https://github.com/jimmypeng-ai/antigravity-setup) - Read-only setup checks for Antigravity network, sign-in and installation problems.
+- [FlicLabs/tellscreen-mcp](https://github.com/FlicLabs/tellscreen-mcp) - Turns a screen recording or video link into a numbered change list with the words said and a screenshot of each moment, so the agent can act on a bug repro or design review. Uses Tellscreen's hosted, closed-source server: free without an account for 5 change lists a month, paid Pro beyond that.
 
 ## Spec-driven development
 
