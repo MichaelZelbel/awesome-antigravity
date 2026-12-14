@@ -181,6 +181,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [arturious/tmux-agy-hatch](https://github.com/arturious/tmux-agy-hatch) - Runs Antigravity CLI sessions in tmux windows and shows which need attention (`CLI`).
 - [gerdr-dev/gerdr](https://github.com/gerdr-dev/gerdr) - Runs Antigravity CLI and other coding agents together in one interface (`CLI`).
 - [sipki-tech/antigravity-research-kit](https://github.com/sipki-tech/antigravity-research-kit) - Runs a research team with parallel scouts and a citation check in Antigravity (`CLI`, `IDE`).
+- [chenshi723/hachineo](https://github.com/chenshi723/hachineo) - Pure-native 144Hz Android workstation that runs the official unmodified Antigravity CLI (`agy`) and Gemini locally on phones and tablets with 329 no-root Termux Linux tools and Android 16+ native Work Island (`CLI`, `Android`).
 
 ## Fixes and quality of life
 
