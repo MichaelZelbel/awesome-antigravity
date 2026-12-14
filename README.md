@@ -77,6 +77,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [wshobson/agents](https://github.com/wshobson/agents) - Plugin marketplace that installs into Antigravity, Claude Code, Codex, Cursor and others (`CLI`).
 - [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) - Google Labs skills for working with the Stitch design MCP server.
 - [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) - 165 skills for research work: biology, chemistry, medicine, scientific databases.
+- [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) - 5 clinical and nutrition `SKILL.md` skills, a zero-auth Remote MCP server (`https://healthvietnam.com/mcp`), 16 free WHO Asia-Pacific calculators, and a 15-language health directory.
 - [NeoLabHQ/context-engineering-kit](https://github.com/NeoLabHQ/context-engineering-kit) - Hand-written skills aimed at better agent output, with a code-review flow included (`CLI`).
 - [samber/cc-skills-golang](https://github.com/samber/cc-skills-golang) - Go skills from the author of `lo`.
 - [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) - 73 game development skills for Godot, Unity, Unreal, three.js and more, with a router that picks the right one.
