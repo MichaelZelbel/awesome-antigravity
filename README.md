@@ -77,7 +77,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [wshobson/agents](https://github.com/wshobson/agents) - Plugin marketplace that installs into Antigravity, Claude Code, Codex, Cursor and others (`CLI`).
 - [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) - Google Labs skills for working with the Stitch design MCP server.
 - [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) - 165 skills for research work: biology, chemistry, medicine, scientific databases.
-- [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) - 5 clinical and nutrition `SKILL.md` skills, a zero-auth Remote MCP server (`https://healthvietnam.com/mcp`), 16 free WHO Asia-Pacific calculators, and a 15-language health directory.
+- [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) - Five health-reference skills and a hosted health MCP server for Antigravity.
 - [NeoLabHQ/context-engineering-kit](https://github.com/NeoLabHQ/context-engineering-kit) - Hand-written skills aimed at better agent output, with a code-review flow included (`CLI`).
 - [samber/cc-skills-golang](https://github.com/samber/cc-skills-golang) - Go skills from the author of `lo`.
 - [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) - 73 game development skills for Godot, Unity, Unreal, three.js and more, with a router that picks the right one.
@@ -92,7 +92,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 ## Single skills worth installing
 
 - [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - Design knowledge for building interfaces that do not look generated.
-- [jangtrinh/design-os](https://github.com/jangtrinh/design-os) - Design CLI that compiles a project's tokens and components into a local design store, writes skills and /ui commands for Antigravity, and checks UI output with deterministic gates. Free, source-available (PolyForm Shield).
+- [jangtrinh/design-os](https://github.com/jangtrinh/design-os) - Builds a local design-system store and gives Antigravity design commands. Source-available (`CLI`).
 - [Nanako0129/sepia](https://github.com/Nanako0129/sepia) - Rewrites prose so it stops reading as machine-written. Has a native Antigravity plugin (`CLI`).
 - [amElnagdy/delegate-skills](https://github.com/amElnagdy/delegate-skills) - Hand a task to a second coding agent, review its diff, land the commit yourself (`CLI`).
 - [strip-ai-tells](https://github.com/MichaelZelbel/teach-it-once-kit/blob/main/skills/strip-ai-tells.md) - Edits prose so it stops sounding machine-written and hands back the edited text, not a report. By the maintainer of this list. A folder ready to copy into `.agents/skills/` (Antigravity, Codex) or `.claude/skills/` (Claude Code) is [in this repository](intelligence/skills/strip-ai-tells).
@@ -100,14 +100,14 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [klingai-dev/antigravity-plugin](https://github.com/klingai-dev/antigravity-plugin) - Kling's own plugin for making images and videos through its hosted MCP server. Needs a Kling account (`CLI`).
 - [ParkerHwang/OpenSocrates](https://github.com/ParkerHwang/OpenSocrates) - Reasoning procedures for checking assumptions, comparing options and weighing evidence. Installs a rule and a skill.
 - [krutytskyi/kissmypost-gemini](https://github.com/krutytskyi/kissmypost-gemini) - Reddit audience data for the agent: which subreddits fit, when to post, where your brand is mentioned. Runs on KissMyPost's hosted server and needs a free account with daily limits.
-- [firecrawl/firecrawl-antigravity-plugin](https://github.com/firecrawl/firecrawl-antigravity-plugin) - Hosted Firecrawl MCP server and two skills: search the web, read pages as Markdown, map and crawl sites, and call [Firecrawl Alexandria](https://alexandria.firecrawl.dev/) data providers. Also in the Antigravity Marketplace. Needs a Firecrawl account; the free plan is 1,000 credits a month, no card (`CLI` `IDE`).
+- [firecrawl/firecrawl-antigravity-plugin](https://github.com/firecrawl/firecrawl-antigravity-plugin) - Lets Antigravity search and read web pages through Firecrawl. Hosted, needs a Firecrawl account (`CLI`, `IDE`).
 - [ultrafastmov/ultrafast](https://github.com/ultrafastmov/ultrafast) - Lets an agent make videos on your GPU (`CLI`).
 - [jimmypeng-ai/antigravity-setup](https://github.com/jimmypeng-ai/antigravity-setup) - Read-only setup checks for Antigravity network, sign-in and installation problems.
-- [FlicLabs/tellscreen-mcp](https://github.com/FlicLabs/tellscreen-mcp) - Turns a screen recording or video link into a numbered change list with the words said and a screenshot of each moment, so the agent can act on a bug repro or design review. Uses Tellscreen's hosted, closed-source server: free without an account for 5 change lists a month, paid Pro beyond that.
-- [FlicLabs/mcpmails-mcp](https://github.com/FlicLabs/mcpmails-mcp) - Three Agent Skills (`mcpmails-physical`, `mcpmails-hyper-abm`, `mcpmails-bespoke-negotiator`) and a hosted Streamable HTTP MCP server (`https://mcpmails.com/mcp`) for sending real physical USPS mail (postcards, First-Class letters, Certified Mail with Return Receipt, checks, EDDM) and custom-domain email. Free quotes and route lookups; live mailpieces are paid per piece via Stripe or HTTP x402 Base USDC.
-- [henriquegpb/microkit](https://github.com/henriquegpb/microkit) - Finds missing interaction feedback in a React interface, such as buttons with no loading state or deletes with no safeguard, and fixes each gap with a component from the MicroKit shadcn registry.
-- [buddy/buddy-plugin](https://github.com/buddy/buddy-plugin) - Official Buddy.Works skill that lets the agent deploy apps, run pipelines and read build logs through the `bdy` CLI. [Buddy's Antigravity page](https://buddy.works/docs/ai-agents/agents/antigravity) also covers the hosted MCP server. Needs a Buddy account, paid after a 14-day trial.
-- [LogBrewCo/observability](https://github.com/LogBrewCo/observability) - Plugin with 4 skills to debug a production error from its logs and traces, add error tracking, read product analytics and check a release. Runs on LogBrew's hosted MCP server and needs a LogBrew account, which has a free tier (`CLI`).
+- [FlicLabs/tellscreen-mcp](https://github.com/FlicLabs/tellscreen-mcp) - Turns a screen recording or video into a numbered change list for an agent. Closed source, hosted.
+- [FlicLabs/mcpmails-mcp](https://github.com/FlicLabs/mcpmails-mcp) - Lets an agent send physical mail and manage custom-domain email. Hosted, paid.
+- [henriquegpb/microkit](https://github.com/henriquegpb/microkit) - Adds a skill for finding and fixing missing interface feedback.
+- [buddy/buddy-plugin](https://github.com/buddy/buddy-plugin) - Lets Antigravity deploy apps, run pipelines and read build logs. Hosted, needs a Buddy account (`CLI`).
+- [LogBrewCo/observability](https://github.com/LogBrewCo/observability) - Skills that help Antigravity debug logs, add error tracking and check releases. Hosted, needs a LogBrew account (`CLI`).
 
 ## Spec-driven development
 
@@ -152,7 +152,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [vladsboev-web/ContextRing](https://github.com/vladsboev-web/ContextRing) - macOS ring and menu bar monitor for how full the context of Antigravity 2.0 is, with 24-hour and 7-day stats. Reads local files only.
 - [Staaaying/ag-vario](https://github.com/Staaaying/ag-vario) - Read-only macOS overlay for Antigravity 2.0 with tokens, context, subagents and quota for each pane, and a 30-day usage heatmap.
 - [Antigravity Reset](https://antigravityreset.com/) - Hosted history of public quota-reset announcements.
-- [Gemini Resets](https://gemini-resets.com/?ref=gh-awesome-antigravity) - Free hosted tracker that shows who each Gemini or Antigravity quota reset covers and links to the original announcement.
+- [Gemini Resets](https://gemini-resets.com/?ref=gh-awesome-antigravity) - Hosted tracker of Gemini and Antigravity quota-reset announcements.
 - [NileDD/antigravity-resets](https://github.com/NileDD/antigravity-resets) - Tracks public Antigravity quota-reset announcements and sends alerts.
 - [sb1733831438-maker/gravity-hud](https://github.com/sb1733831438-maker/gravity-hud) - Shows agent activity, context and quota in the Antigravity CLI status line (`CLI`).
 - [qiudai0627/agy-usage](https://github.com/qiudai0627/agy-usage) - Shows Antigravity quota use and reset times in local dashboards and status lines (`CLI` `IDE`).
@@ -163,7 +163,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [wycocoyu/agy-context-dashboard](https://github.com/wycocoyu/agy-context-dashboard) - Local dashboard for Antigravity context, token use and quotas (`CLI`, `IDE`).
 - [AI Usage Menu](https://github.com/navbuildz/ai-usage-menu) - macOS menu-bar monitor for Antigravity session and weekly quotas (`CLI`).
 - [GeminiReset](https://geminireset.com/history/) - Tracks public Antigravity quota-reset announcements.
-- [souhhcong/antigravity-context-intelligence](https://github.com/souhhcong/antigravity-context-intelligence) - Shows how full the context is and what fills it, with cache misses, compaction alerts, cost and quota, in a side panel, the CLI status line and an IDE status bar item. Reads local session files, so it costs no tokens (`CLI` `IDE`).
+- [souhhcong/antigravity-context-intelligence](https://github.com/souhhcong/antigravity-context-intelligence) - Shows Antigravity context, cache, quota and cost in local views (`CLI`, `IDE`).
 
 ## Safety
 
@@ -171,7 +171,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [google/mantis](https://github.com/google/mantis) - Google's toolkit for agents that find, reproduce and patch vulnerabilities.
 - [q18270781127-ai/agy-guard](https://github.com/q18270781127-ai/agy-guard) - Blocks destructive Antigravity actions and keeps local restore points (`CLI` `IDE`).
 - [CQR-Cybersecurity-LLC/insomnia-mcp](https://github.com/CQR-Cybersecurity-LLC/insomnia-mcp) - Security scanning tools for Antigravity.
-- [0xheycat/prodseal](https://github.com/0xheycat/prodseal) - Zero-dependency preflight scanner (66 rules, pre-bucket secret redaction, SARIF 2.1.0), deterministic 5-pillar readiness scorer, and CDP DOM probe for Antigravity (`CLI` `IDE`). Ships a native `plugin.json` and `skills/prodseal/SKILL.md`.
+- [0xheycat/prodseal](https://github.com/0xheycat/prodseal) - Checks an Antigravity project for production risks and supplies a hardening skill (`CLI`, `IDE`).
 
 ## Running several agents
 
@@ -185,12 +185,12 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [Tesseract](https://tesseract.dev) - Desktop app for macOS, Windows and Linux that runs the Antigravity CLI and 13 other coding agent frameworks in one window, a different one in each conversation. Closed source, free (`CLI`).
 - [jaon13/agent-plugins](https://github.com/jaon13/agent-plugins) - Antigravity plugins that lock modules so parallel sessions do not edit the same code, with .NET and Rust build rules and a side panel.
 - [TardisBooo/antigravity-codex-orchestrator](https://github.com/TardisBooo/antigravity-codex-orchestrator) - Codex Direct Relay: hand a coding task from Antigravity to the Codex CLI, read-only by default, and get a summary of the changes back (`CLI`).
-- [zjshen14/agy-hq](https://github.com/zjshen14/agy-hq) - Personal agent OS in zero-dependency Go for macOS and Linux: keeps a non-blocking coordinator thread while fanning coding tasks out to isolated git worktrees, isolates personal memory and credentials in a git-ignored local vault, and adds 0-token background checks with SHA-256 outbound approval gates.
+- [zjshen14/agy-hq](https://github.com/zjshen14/agy-hq) - Runs a personal agent workspace with Antigravity and isolated local memory.
 - [arturious/tmux-agy-hatch](https://github.com/arturious/tmux-agy-hatch) - Runs Antigravity CLI sessions in tmux windows and shows which need attention (`CLI`).
 - [gerdr-dev/gerdr](https://github.com/gerdr-dev/gerdr) - Runs Antigravity CLI and other coding agents together in one interface (`CLI`).
 - [sipki-tech/antigravity-research-kit](https://github.com/sipki-tech/antigravity-research-kit) - Runs a research team with parallel scouts and a citation check in Antigravity (`CLI`, `IDE`).
-- [chenshi723/hachineo](https://github.com/chenshi723/hachineo) - Pure-native 144Hz Android workstation that runs the official unmodified Antigravity CLI (`agy`) and Gemini locally on phones and tablets with 329 no-root Termux Linux tools and Android 16+ native Work Island (`CLI`, `Android`).
-- [furkanyesildag/headagent](https://github.com/furkanyesildag/headagent) - Runs the Antigravity CLI as one member of a team with Claude Code, Codex and OpenCode: a lead plans, members work in their own git worktrees, and an agent from another vendor reviews the diff (`CLI`).
+- [chenshi723/hachineo](https://github.com/chenshi723/hachineo) - Runs the Antigravity CLI on Android phones and tablets (`CLI`).
+- [furkanyesildag/headagent](https://github.com/furkanyesildag/headagent) - Runs Antigravity alongside other coding agents in one team (`CLI`).
 
 ## Fixes and quality of life
 
@@ -207,7 +207,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [loginov-kirill/antigravity-remote](https://github.com/loginov-kirill/antigravity-remote) - Watch Antigravity sessions and approve tool calls from Apple devices through a local Mac bridge (`IDE`).
 - [RickyL-2000/local-html-preview](https://github.com/RickyL-2000/local-html-preview) - Previews local HTML files and their assets in the Antigravity side panel (`IDE`).
 - [isdou/antigravity-isdou-theme](https://github.com/isdou/antigravity-isdou-theme) - Adds themes, Chinese localization and a quota display to Antigravity 2.0 (`IDE`).
-- [pzpupu/agy-run](https://github.com/pzpupu/agy-run) - Side-panel task launcher that auto-discovers project manifests (Node, Python, Rust, Go, Java, Make, Docker), JetBrains IDEA and VS Code configs with live ANSI logs, URL detection and zero idle token overhead (`IDE`).
+- [pzpupu/agy-run](https://github.com/pzpupu/agy-run) - Adds a side-panel task launcher to Antigravity projects (`IDE`).
 
 ## Known CLI problems
 
