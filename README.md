@@ -189,7 +189,6 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [arturious/tmux-agy-hatch](https://github.com/arturious/tmux-agy-hatch) - Runs Antigravity CLI sessions in tmux windows and shows which need attention (`CLI`).
 - [gerdr-dev/gerdr](https://github.com/gerdr-dev/gerdr) - Runs Antigravity CLI and other coding agents together in one interface (`CLI`).
 - [sipki-tech/antigravity-research-kit](https://github.com/sipki-tech/antigravity-research-kit) - Runs a research team with parallel scouts and a citation check in Antigravity (`CLI`, `IDE`).
-- [chenshi723/hachineo](https://github.com/chenshi723/hachineo) - Runs the Antigravity CLI on Android phones and tablets (`CLI`).
 - [furkanyesildag/headagent](https://github.com/furkanyesildag/headagent) - Runs Antigravity alongside other coding agents in one team (`CLI`).
 
 ## Fixes and quality of life
@@ -208,6 +207,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [RickyL-2000/local-html-preview](https://github.com/RickyL-2000/local-html-preview) - Previews local HTML files and their assets in the Antigravity side panel (`IDE`).
 - [isdou/antigravity-isdou-theme](https://github.com/isdou/antigravity-isdou-theme) - Adds themes, Chinese localization and a quota display to Antigravity 2.0 (`IDE`).
 - [pzpupu/agy-run](https://github.com/pzpupu/agy-run) - Adds a side-panel task launcher to Antigravity projects (`IDE`).
+- [chenshi723/hachineo](https://github.com/chenshi723/hachineo) - Runs the Antigravity CLI on Android phones and tablets (`CLI`).
 
 ## Known CLI problems
 
