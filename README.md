@@ -102,6 +102,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [ultrafastmov/ultrafast](https://github.com/ultrafastmov/ultrafast) - Lets an agent make videos on your GPU (`CLI`).
 - [jimmypeng-ai/antigravity-setup](https://github.com/jimmypeng-ai/antigravity-setup) - Read-only setup checks for Antigravity network, sign-in and installation problems.
 - [FlicLabs/tellscreen-mcp](https://github.com/FlicLabs/tellscreen-mcp) - Turns a screen recording or video link into a numbered change list with the words said and a screenshot of each moment, so the agent can act on a bug repro or design review. Uses Tellscreen's hosted, closed-source server: free without an account for 5 change lists a month, paid Pro beyond that.
+- [FlicLabs/mcpmails-mcp](https://github.com/FlicLabs/mcpmails-mcp) - Three Agent Skills (`mcpmails-physical`, `mcpmails-hyper-abm`, `mcpmails-bespoke-negotiator`) and a hosted Streamable HTTP MCP server (`https://mcpmails.com/mcp`) for sending real physical USPS mail (postcards, First-Class letters, Certified Mail with Return Receipt, checks, EDDM) and custom-domain email. Free quotes and route lookups; live mailpieces are paid per piece via Stripe or HTTP x402 Base USDC.
 
 ## Spec-driven development
 
