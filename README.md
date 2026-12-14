@@ -105,6 +105,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [FlicLabs/tellscreen-mcp](https://github.com/FlicLabs/tellscreen-mcp) - Turns a screen recording or video link into a numbered change list with the words said and a screenshot of each moment, so the agent can act on a bug repro or design review. Uses Tellscreen's hosted, closed-source server: free without an account for 5 change lists a month, paid Pro beyond that.
 - [FlicLabs/mcpmails-mcp](https://github.com/FlicLabs/mcpmails-mcp) - Three Agent Skills (`mcpmails-physical`, `mcpmails-hyper-abm`, `mcpmails-bespoke-negotiator`) and a hosted Streamable HTTP MCP server (`https://mcpmails.com/mcp`) for sending real physical USPS mail (postcards, First-Class letters, Certified Mail with Return Receipt, checks, EDDM) and custom-domain email. Free quotes and route lookups; live mailpieces are paid per piece via Stripe or HTTP x402 Base USDC.
 - [henriquegpb/microkit](https://github.com/henriquegpb/microkit) - Finds missing interaction feedback in a React interface, such as buttons with no loading state or deletes with no safeguard, and fixes each gap with a component from the MicroKit shadcn registry.
+- [buddy/buddy-plugin](https://github.com/buddy/buddy-plugin) - Official Buddy.Works skill that lets the agent deploy apps, run pipelines and read build logs through the `bdy` CLI. [Buddy's Antigravity page](https://buddy.works/docs/ai-agents/agents/antigravity) also covers the hosted MCP server. Needs a Buddy account, paid after a 14-day trial.
 
 ## Spec-driven development
 
