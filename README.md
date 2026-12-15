@@ -108,6 +108,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [henriquegpb/microkit](https://github.com/henriquegpb/microkit) - Adds a skill for finding and fixing missing interface feedback.
 - [buddy/buddy-plugin](https://github.com/buddy/buddy-plugin) - Lets Antigravity deploy apps, run pipelines and read build logs. Hosted, needs a Buddy account (`CLI`).
 - [LogBrewCo/observability](https://github.com/LogBrewCo/observability) - Skills that help Antigravity debug logs, add error tracking and check releases. Hosted, needs a LogBrew account (`CLI`).
+- [keenableai/keenable-antigravity](https://github.com/keenableai/keenable-antigravity) - Lets Antigravity search the web and read pages as clean markdown through Keenable's hosted server, plus a skill for web lookups. Hosted; works without an account, or with your own API key (`CLI`, `IDE`).
 
 ## Spec-driven development
 
