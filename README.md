@@ -190,6 +190,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [gerdr-dev/gerdr](https://github.com/gerdr-dev/gerdr) - Runs Antigravity CLI and other coding agents together in one interface (`CLI`).
 - [sipki-tech/antigravity-research-kit](https://github.com/sipki-tech/antigravity-research-kit) - Runs a research team with parallel scouts and a citation check in Antigravity (`CLI`, `IDE`).
 - [furkanyesildag/headagent](https://github.com/furkanyesildag/headagent) - Runs Antigravity alongside other coding agents in one team (`CLI`).
+- [phnx-labs/rush-mcp](https://github.com/phnx-labs/rush-mcp) - Antigravity plugin that hands a task to a cloud agent, several at once, each in its own cloud computer, and brings back a pull request, report, files or an answer. Hosted, needs a Rush account (`CLI`).
 
 ## Fixes and quality of life
 
