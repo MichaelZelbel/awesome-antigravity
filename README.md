@@ -190,6 +190,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [gerdr-dev/gerdr](https://github.com/gerdr-dev/gerdr) - Runs Antigravity CLI and other coding agents together in one interface (`CLI`).
 - [sipki-tech/antigravity-research-kit](https://github.com/sipki-tech/antigravity-research-kit) - Runs a research team with parallel scouts and a citation check in Antigravity (`CLI`, `IDE`).
 - [furkanyesildag/headagent](https://github.com/furkanyesildag/headagent) - Runs Antigravity alongside other coding agents in one team (`CLI`).
+- [drishya-dev/drishya](https://github.com/drishya-dev/drishya) - Local app that follows Antigravity sessions next to Claude Code and Codex ones, live or as a replay: the files read, the commands and their output, and the diffs written, beside your repository. Read-only for Antigravity.
 
 ## Fixes and quality of life
 
