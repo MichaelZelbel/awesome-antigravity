@@ -108,6 +108,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [henriquegpb/microkit](https://github.com/henriquegpb/microkit) - Adds a skill for finding and fixing missing interface feedback.
 - [buddy/buddy-plugin](https://github.com/buddy/buddy-plugin) - Lets Antigravity deploy apps, run pipelines and read build logs. Hosted, needs a Buddy account (`CLI`).
 - [LogBrewCo/observability](https://github.com/LogBrewCo/observability) - Skills that help Antigravity debug logs, add error tracking and check releases. Hosted, needs a LogBrew account (`CLI`).
+- [theguysaccount/giftanalyzer-mcp](https://github.com/theguysaccount/giftanalyzer-mcp) - Analyzes public social profiles and curates shoppable gifts from eBay, Etsy, Amazon and Open Library through a hosted MCP server and `SKILL.md`. Hosted; 5 free tools, paid AI tools.
 
 ## Spec-driven development
 
