@@ -108,6 +108,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [henriquegpb/microkit](https://github.com/henriquegpb/microkit) - Adds a skill for finding and fixing missing interface feedback.
 - [buddy/buddy-plugin](https://github.com/buddy/buddy-plugin) - Lets Antigravity deploy apps, run pipelines and read build logs. Hosted, needs a Buddy account (`CLI`).
 - [LogBrewCo/observability](https://github.com/LogBrewCo/observability) - Skills that help Antigravity debug logs, add error tracking and check releases. Hosted, needs a LogBrew account (`CLI`).
+- [tubeagentkit/youtube-transcript-skills](https://github.com/tubeagentkit/youtube-transcript-skills) - Lets the agent get YouTube transcripts, search YouTube and browse channels and playlists through the GetYouTubeTranscript API. Hosted, paid API with a few free requests.
 
 ## Spec-driven development
 
