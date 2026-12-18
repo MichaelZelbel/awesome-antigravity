@@ -190,6 +190,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [gerdr-dev/gerdr](https://github.com/gerdr-dev/gerdr) - Runs Antigravity CLI and other coding agents together in one interface (`CLI`).
 - [sipki-tech/antigravity-research-kit](https://github.com/sipki-tech/antigravity-research-kit) - Runs a research team with parallel scouts and a citation check in Antigravity (`CLI`, `IDE`).
 - [furkanyesildag/headagent](https://github.com/furkanyesildag/headagent) - Runs Antigravity alongside other coding agents in one team (`CLI`).
+- [YanisYK/foxswarm](https://github.com/YanisYK/foxswarm) - Adaptive multi-agent swarm plugin for Antigravity that reframes prompts, runs 2 to 50+ parallel specialists with a 0-token preflight and 3-judge Jury, and provides a live 4-tab side panel and MCP App monitor.
 
 ## Fixes and quality of life
 
