@@ -208,6 +208,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [isdou/antigravity-isdou-theme](https://github.com/isdou/antigravity-isdou-theme) - Adds themes, Chinese localization and a quota display to Antigravity 2.0 (`IDE`).
 - [pzpupu/agy-run](https://github.com/pzpupu/agy-run) - Adds a side-panel task launcher to Antigravity projects (`IDE`).
 - [chenshi723/hachineo](https://github.com/chenshi723/hachineo) - Runs the Antigravity CLI on Android phones and tablets (`CLI`).
+- [Vort3x-k/agy-stickers](https://github.com/Vort3x-k/agy-stickers) - Local-first personal meme and sticker library MCP App with folder drag-and-drop, 16-in-1 vision tagging, zero-image-token replies, and an optional desktop inline picker.
 
 ## Known CLI problems
 
