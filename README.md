@@ -164,6 +164,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [AI Usage Menu](https://github.com/navbuildz/ai-usage-menu) - macOS menu-bar monitor for Antigravity session and weekly quotas (`CLI`).
 - [GeminiReset](https://geminireset.com/history/) - Tracks public Antigravity quota-reset announcements.
 - [souhhcong/antigravity-context-intelligence](https://github.com/souhhcong/antigravity-context-intelligence) - Shows Antigravity context, cache, quota and cost in local views (`CLI`, `IDE`).
+- [ThomasConway01/redline](https://github.com/ThomasConway01/redline) - Native desktop dashboard that shows live Claude, Codex and Antigravity usage limits as gauges with reset countdowns, threshold notifications and local usage history. Written in Rust with egui (`CLI`).
 
 ## Safety
 
