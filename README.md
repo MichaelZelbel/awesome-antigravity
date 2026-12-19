@@ -190,6 +190,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [gerdr-dev/gerdr](https://github.com/gerdr-dev/gerdr) - Runs Antigravity CLI and other coding agents together in one interface (`CLI`).
 - [sipki-tech/antigravity-research-kit](https://github.com/sipki-tech/antigravity-research-kit) - Runs a research team with parallel scouts and a citation check in Antigravity (`CLI`, `IDE`).
 - [furkanyesildag/headagent](https://github.com/furkanyesildag/headagent) - Runs Antigravity alongside other coding agents in one team (`CLI`).
+- [yerass11/chill](https://github.com/yerass11/chill) - Plugin that makes heavy iOS and Android builds from parallel agents wait their turn, so the computer stays cool and each simulator or emulator serves one build at a time.
 
 ## Fixes and quality of life
 
