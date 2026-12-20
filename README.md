@@ -108,6 +108,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [henriquegpb/microkit](https://github.com/henriquegpb/microkit) - Adds a skill for finding and fixing missing interface feedback.
 - [buddy/buddy-plugin](https://github.com/buddy/buddy-plugin) - Lets Antigravity deploy apps, run pipelines and read build logs. Hosted, needs a Buddy account (`CLI`).
 - [LogBrewCo/observability](https://github.com/LogBrewCo/observability) - Skills that help Antigravity debug logs, add error tracking and check releases. Hosted, needs a LogBrew account (`CLI`).
+- [haryai-com/nano-banana-skill](https://github.com/haryai-com/nano-banana-skill) - Lets the agent make and edit images with Google's Nano Banana 3 and shows the price before each one. Hosted, paid from a HaryAI balance (`CLI`).
 
 ## Spec-driven development
 
