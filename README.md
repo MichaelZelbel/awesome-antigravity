@@ -81,7 +81,6 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [NeoLabHQ/context-engineering-kit](https://github.com/NeoLabHQ/context-engineering-kit) - Hand-written skills aimed at better agent output, with a code-review flow included (`CLI`).
 - [samber/cc-skills-golang](https://github.com/samber/cc-skills-golang) - Go skills from the author of `lo`.
 - [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) - 73 game development skills for Godot, Unity, Unreal, three.js and more, with a router that picks the right one.
-- [gdfsdjj145/awesome-game-skill](https://github.com/gdfsdjj145/awesome-game-skill) - 37 game development skills covering 2D character sprite pipelines (Web and Godot 4), a 60-rule game-feel static repo auditor, shaders, and combat systems, with free browser labs on gameskill.dev and optional paid packs (`CLI` `IDE`).
 - [Pranav-Nexus/antigravity-skill-porter](https://github.com/Pranav-Nexus/antigravity-skill-porter) - Converts skills written for Claude Code or Cursor into Antigravity plugins: swaps the tool names, reads `GEMINI.md` and `AGENTS.md`, adds the `plugin.json`.
 - [gurodino/skill-forge](https://github.com/gurodino/skill-forge) - Converts Claude Code and Cursor skills into Antigravity plugins and checks their size (`CLI`, `IDE`).
 - [sipki-tech/antigravity-meta-plugin-kit](https://github.com/sipki-tech/antigravity-meta-plugin-kit) - Toolkit for building and checking Antigravity plugins (`CLI`, `IDE`).
@@ -89,7 +88,8 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [zColdWater/omniforge-skills](https://github.com/zColdWater/omniforge-skills) - 50 read-only checks to run before a launch: web and Supabase security, email DNS records, domain and trademark lookups (`CLI`).
 - [Aident Loadout](https://aident.ai) - Hosted service that gives an agent 400+ ready-made skills and the apps you connect once, through an MCP server, a CLI or an [Agent Skill](https://github.com/Aident-AI/aident-skill). Closed source, pay-as-you-go.
 - [Antigravity Skills](https://antigravityskills.com/skills) - Hosted directory of Antigravity skills. Closed source, needs a Google account and is paid after the first download.
-- [magichourhq/skills](https://github.com/magichourhq/skills) - 23 agent skills for AI video, image, and audio creation workflows using the hosted Magic Hour API and MCP server (MIT skills; commercial hosted service with a free tier).
+- [magichourhq/skills](https://github.com/magichourhq/skills) - Skills for making video, images and audio with Magic Hour. Hosted, paid, needs a Magic Hour account.
+- [gdfsdjj145/awesome-game-skill](https://github.com/gdfsdjj145/awesome-game-skill) - Game development skills for sprites, game feel, shaders and combat. Optional paid packs (`CLI`, `IDE`).
 
 ## Single skills worth installing
 
@@ -110,9 +110,9 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [henriquegpb/microkit](https://github.com/henriquegpb/microkit) - Adds a skill for finding and fixing missing interface feedback.
 - [buddy/buddy-plugin](https://github.com/buddy/buddy-plugin) - Lets Antigravity deploy apps, run pipelines and read build logs. Hosted, needs a Buddy account (`CLI`).
 - [LogBrewCo/observability](https://github.com/LogBrewCo/observability) - Skills that help Antigravity debug logs, add error tracking and check releases. Hosted, needs a LogBrew account (`CLI`).
-- [keenableai/keenable-antigravity](https://github.com/keenableai/keenable-antigravity) - Lets Antigravity search the web and read pages as clean markdown through Keenable's hosted server, plus a skill for web lookups. Hosted; works without an account, or with your own API key (`CLI`, `IDE`).
-- [tubeagentkit/youtube-transcript-skills](https://github.com/tubeagentkit/youtube-transcript-skills) - Lets the agent get YouTube transcripts, search YouTube and browse channels and playlists through the GetYouTubeTranscript API. Hosted, paid API with a few free requests.
-- [haryai-com/nano-banana-skill](https://github.com/haryai-com/nano-banana-skill) - Lets the agent make and edit images with Google's Nano Banana 3 and shows the price before each one. Hosted, paid from a HaryAI balance (`CLI`).
+- [keenableai/keenable-antigravity](https://github.com/keenableai/keenable-antigravity) - Lets Antigravity search the web and read pages through Keenable. Hosted (`CLI`, `IDE`).
+- [tubeagentkit/youtube-transcript-skills](https://github.com/tubeagentkit/youtube-transcript-skills) - Lets an agent get YouTube transcripts and search channels and playlists. Hosted, paid API, needs a GetYouTubeTranscript account.
+- [haryai-com/nano-banana-skill](https://github.com/haryai-com/nano-banana-skill) - Makes and edits images with Google's Nano Banana and shows the price beforehand. Hosted, paid, needs a HaryAI account (`CLI`).
 
 ## Spec-driven development
 
@@ -130,9 +130,9 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [minyaozhu/work-plan](https://github.com/minyaozhu/work-plan) - Keeps a task plan, handoffs between chats and project memory in a local database, and warns when two chats edit the same files (`IDE`).
 - [AncientiCe/palace-rs](https://github.com/AncientiCe/palace-rs) - Local memory for coding agents in one program and one SQLite file, with local embeddings and keyword plus vector search (`IDE`).
 - [WiseYaroslav28/antigravity-features-v2](https://github.com/WiseYaroslav28/antigravity-features-v2) - Adds local cross-chat memory and context tools to Antigravity 2.0 (`IDE`).
-- [AgentGraph](https://github.com/makerY666/AgentGraph) - Tracks pending dependencies and test evidence in a local task graph, counting each deliverable once across nested phases.
 - [Riho-He/antigravity-compaction-guard](https://github.com/Riho-He/antigravity-compaction-guard) - Warns before Antigravity context compaction and prepares a session handoff (`IDE`).
-- [huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain) - Obsidian vault the agent uses as long-term memory: 49 skills in `.agents/skills/` file braindumps, meeting notes and people profiles as Markdown in Git.
+- [huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain) - Uses an Obsidian vault as long-term agent memory for notes and people profiles.
+- [makerY666/AgentGraph](https://github.com/makerY666/AgentGraph) - Tracks dependencies and test evidence in a local task graph.
 
 ## Code intelligence
 
@@ -170,8 +170,8 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [wycocoyu/agy-context-dashboard](https://github.com/wycocoyu/agy-context-dashboard) - Local dashboard for Antigravity context, token use and quotas (`CLI`, `IDE`).
 - [AI Usage Menu](https://github.com/navbuildz/ai-usage-menu) - macOS menu-bar monitor for Antigravity session and weekly quotas (`CLI`).
 - [GeminiReset](https://geminireset.com/history/) - Tracks public Antigravity quota-reset announcements.
-- [Antigravity Resets](https://antigravityresets.com/en/antigravity-reset-history/) - Separates advance notices from confirmed quota resets and links to a local-time calculator (closed source).
 - [souhhcong/antigravity-context-intelligence](https://github.com/souhhcong/antigravity-context-intelligence) - Shows Antigravity context, cache, quota and cost in local views (`CLI`, `IDE`).
+- [Antigravity Resets](https://antigravityresets.com/en/antigravity-reset-history/) - Tracks Antigravity quota-reset notices and confirmed resets with a local-time calculator. Hosted, closed source.
 
 ## Safety
 
@@ -198,10 +198,10 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [gerdr-dev/gerdr](https://github.com/gerdr-dev/gerdr) - Runs Antigravity CLI and other coding agents together in one interface (`CLI`).
 - [sipki-tech/antigravity-research-kit](https://github.com/sipki-tech/antigravity-research-kit) - Runs a research team with parallel scouts and a citation check in Antigravity (`CLI`, `IDE`).
 - [furkanyesildag/headagent](https://github.com/furkanyesildag/headagent) - Runs Antigravity alongside other coding agents in one team (`CLI`).
-- [phnx-labs/rush-mcp](https://github.com/phnx-labs/rush-mcp) - Antigravity plugin that hands a task to a cloud agent, several at once, each in its own cloud computer, and brings back a pull request, report, files or an answer. Hosted, needs a Rush account (`CLI`).
-- [drishya-dev/drishya](https://github.com/drishya-dev/drishya) - Local app that follows Antigravity sessions next to Claude Code and Codex ones, live or as a replay: the files read, the commands and their output, and the diffs written, beside your repository. Read-only for Antigravity.
-- [YanisYK/foxswarm](https://github.com/YanisYK/foxswarm) - Adaptive multi-agent swarm plugin for Antigravity that reframes prompts, runs 2 to 50+ parallel specialists with a 0-token preflight and 3-judge Jury, and provides a live 4-tab side panel and MCP App monitor.
-- [yerass11/chill](https://github.com/yerass11/chill) - Plugin that makes heavy iOS and Android builds from parallel agents wait their turn, so the computer stays cool and each simulator or emulator serves one build at a time.
+- [phnx-labs/rush-mcp](https://github.com/phnx-labs/rush-mcp) - Sends tasks to parallel cloud agents and returns their work. Hosted, pay-as-you-go, needs a Rush account (`CLI`).
+- [drishya-dev/drishya](https://github.com/drishya-dev/drishya) - Follows and replays Antigravity and other coding agent sessions in a local app. Read-only for Antigravity.
+- [YanisYK/foxswarm](https://github.com/YanisYK/foxswarm) - Runs parallel specialist agents and monitors their work in Antigravity.
+- [yerass11/chill](https://github.com/yerass11/chill) - Queues iOS and Android builds from parallel agents so they run one at a time.
 
 ## Fixes and quality of life
 
@@ -214,15 +214,15 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [Arnav8452/atom](https://github.com/Arnav8452/atom) - Adds a pixel mascot that shows Antigravity activity and quota status (`CLI` `IDE`).
 - [lukeinx/agy-remote-wecom](https://github.com/lukeinx/agy-remote-wecom) - Control Antigravity CLI sessions on your Mac from WeCom on your phone: resume sessions, send files, approve tool calls. Chinese interface (`CLI`).
 - [yuanwansi/antigravity-zh-cn](https://github.com/yuanwansi/antigravity-zh-cn) - Translates the Antigravity 2.0 interface into Simplified Chinese by patching the app, and restores the original from a backup.
-- [shitou2226/antigravity-sync](https://github.com/shitou2226/antigravity-sync) - Matches Simplified Chinese resources to the installed Antigravity version on Windows and updates selected plugins after the app closes.
 - [GHSaiMo/antigravity-mobile](https://github.com/GHSaiMo/antigravity-mobile) - Multigravity: watch and approve your Antigravity sessions from an iPhone, an Android phone or a browser, through a small gateway on your computer (`CLI` `IDE`).
 - [loginov-kirill/antigravity-remote](https://github.com/loginov-kirill/antigravity-remote) - Watch Antigravity sessions and approve tool calls from Apple devices through a local Mac bridge (`IDE`).
 - [RickyL-2000/local-html-preview](https://github.com/RickyL-2000/local-html-preview) - Previews local HTML files and their assets in the Antigravity side panel (`IDE`).
 - [isdou/antigravity-isdou-theme](https://github.com/isdou/antigravity-isdou-theme) - Adds themes, Chinese localization and a quota display to Antigravity 2.0 (`IDE`).
-- [Antigravity Spacetime](https://github.com/dellanio/antigravity-spacetime) - Dark animated cosmic theme: curved cyan-to-violet spacetime funnel, vortices, glowing particles and drifting asteroids as animated SVG wallpapers for Home and Chat, with reduced-motion support. MIT.
 - [pzpupu/agy-run](https://github.com/pzpupu/agy-run) - Adds a side-panel task launcher to Antigravity projects (`IDE`).
 - [chenshi723/hachineo](https://github.com/chenshi723/hachineo) - Runs the Antigravity CLI on Android phones and tablets (`CLI`).
-- [Vort3x-k/agy-stickers](https://github.com/Vort3x-k/agy-stickers) - Local bidirectional meme and GIF chat MCP App (EN/ZH) for Google Antigravity: AI auto-replies with your memes (0 image tokens, 0 tool cards), optional Alt+E / type-to-suggest full-speed GIF bubbles (zero-patch Sidecar+CDP or reversible ASAR), 4-stage pixel dedup, 16-in-1 4x4 PNG no-key vision tagging, 4 CC0 demos, doctor repair, and 62 tests across 5-way CI.
+- [Vort3x-k/agy-stickers](https://github.com/Vort3x-k/agy-stickers) - Adds meme and GIF conversations to Antigravity chat.
+- [shitou2226/antigravity-sync](https://github.com/shitou2226/antigravity-sync) - Matches Simplified Chinese resources to Antigravity on Windows and updates selected plugins.
+- [dellanio/antigravity-spacetime](https://github.com/dellanio/antigravity-spacetime) - Adds animated space-themed wallpapers to Antigravity Home and Chat.
 
 ## Known CLI problems
 
@@ -241,7 +241,7 @@ Compiled on 2026-09-21 from the most discussed threads on Google's own [issue tr
 - [ykdojo/antigravity-cli-tips](https://github.com/ykdojo/antigravity-cli-tips) - Practical tips for the Antigravity CLI (`agy`) by YK Sugi of CS Dojo: aliases, a custom status line, an agent-run development cycle.
 - [The unofficial Antigravity guide](https://github.com/MichaelZelbel/awesome-antigravity/blob/main/ANTIGRAVITY_GUIDE.md) - Setup, core concepts and working habits. Lives in this repository.
 - [Antigravity CLI with a custom Gemini endpoint](https://ethan-cur.github.io/claude-code-custom-base-url/antigravity/) - Guide to use a custom Gemini endpoint with the Antigravity CLI. Needs a paid third-party API account (`CLI`).
-- [Google Account and Antigravity appeals](https://promptblueprints.tech/news-article/google-account-banned-gemini-neon/) - Distinguishes an Antigravity-only suspension from a disabled Google Account and links to the review process for each.
+- [Google Account and Antigravity appeals](https://promptblueprints.tech/news-article/google-account-banned-gemini-neon/) - Distinguishes Antigravity suspensions from disabled Google Accounts and links to the review process for each.
 
 ### Where skills, rules, plugins and MCP settings go
 
