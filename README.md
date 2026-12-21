@@ -206,6 +206,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [loginov-kirill/antigravity-remote](https://github.com/loginov-kirill/antigravity-remote) - Watch Antigravity sessions and approve tool calls from Apple devices through a local Mac bridge (`IDE`).
 - [RickyL-2000/local-html-preview](https://github.com/RickyL-2000/local-html-preview) - Previews local HTML files and their assets in the Antigravity side panel (`IDE`).
 - [isdou/antigravity-isdou-theme](https://github.com/isdou/antigravity-isdou-theme) - Adds themes, Chinese localization and a quota display to Antigravity 2.0 (`IDE`).
+- [Antigravity Spacetime](https://github.com/dellanio/antigravity-spacetime) - Dark animated cosmic theme: curved cyan-to-violet spacetime funnel, vortices, glowing particles and drifting asteroids as animated SVG wallpapers for Home and Chat, with reduced-motion support. MIT.
 - [pzpupu/agy-run](https://github.com/pzpupu/agy-run) - Adds a side-panel task launcher to Antigravity projects (`IDE`).
 - [chenshi723/hachineo](https://github.com/chenshi723/hachineo) - Runs the Antigravity CLI on Android phones and tablets (`CLI`).
 
