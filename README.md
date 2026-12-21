@@ -81,6 +81,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [NeoLabHQ/context-engineering-kit](https://github.com/NeoLabHQ/context-engineering-kit) - Hand-written skills aimed at better agent output, with a code-review flow included (`CLI`).
 - [samber/cc-skills-golang](https://github.com/samber/cc-skills-golang) - Go skills from the author of `lo`.
 - [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) - 73 game development skills for Godot, Unity, Unreal, three.js and more, with a router that picks the right one.
+- [gdfsdjj145/awesome-game-skill](https://github.com/gdfsdjj145/awesome-game-skill) - 37 game development skills covering 2D character sprite pipelines (Web and Godot 4), a 60-rule game-feel static repo auditor, shaders, and combat systems, with free browser labs on gameskill.dev and optional paid packs (`CLI` `IDE`).
 - [Pranav-Nexus/antigravity-skill-porter](https://github.com/Pranav-Nexus/antigravity-skill-porter) - Converts skills written for Claude Code or Cursor into Antigravity plugins: swaps the tool names, reads `GEMINI.md` and `AGENTS.md`, adds the `plugin.json`.
 - [gurodino/skill-forge](https://github.com/gurodino/skill-forge) - Converts Claude Code and Cursor skills into Antigravity plugins and checks their size (`CLI`, `IDE`).
 - [sipki-tech/antigravity-meta-plugin-kit](https://github.com/sipki-tech/antigravity-meta-plugin-kit) - Toolkit for building and checking Antigravity plugins (`CLI`, `IDE`).
