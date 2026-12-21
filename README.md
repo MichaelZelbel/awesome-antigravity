@@ -88,6 +88,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [zColdWater/omniforge-skills](https://github.com/zColdWater/omniforge-skills) - 50 read-only checks to run before a launch: web and Supabase security, email DNS records, domain and trademark lookups (`CLI`).
 - [Aident Loadout](https://aident.ai) - Hosted service that gives an agent 400+ ready-made skills and the apps you connect once, through an MCP server, a CLI or an [Agent Skill](https://github.com/Aident-AI/aident-skill). Closed source, pay-as-you-go.
 - [Antigravity Skills](https://antigravityskills.com/skills) - Hosted directory of Antigravity skills. Closed source, needs a Google account and is paid after the first download.
+- [magichourhq/skills](https://github.com/magichourhq/skills) - 23 agent skills for AI video, image, and audio creation workflows using the hosted Magic Hour API and MCP server (MIT skills; commercial hosted service with a free tier).
 
 ## Single skills worth installing
 
