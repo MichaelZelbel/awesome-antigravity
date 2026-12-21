@@ -238,6 +238,7 @@ Compiled on 2026-09-21 from the most discussed threads on Google's own [issue tr
 - [ykdojo/antigravity-cli-tips](https://github.com/ykdojo/antigravity-cli-tips) - Practical tips for the Antigravity CLI (`agy`) by YK Sugi of CS Dojo: aliases, a custom status line, an agent-run development cycle.
 - [The unofficial Antigravity guide](https://github.com/MichaelZelbel/awesome-antigravity/blob/main/ANTIGRAVITY_GUIDE.md) - Setup, core concepts and working habits. Lives in this repository.
 - [Antigravity CLI with a custom Gemini endpoint](https://ethan-cur.github.io/claude-code-custom-base-url/antigravity/) - Guide to use a custom Gemini endpoint with the Antigravity CLI. Needs a paid third-party API account (`CLI`).
+- [Google Account and Antigravity appeals](https://promptblueprints.tech/news-article/google-account-banned-gemini-neon/) - Distinguishes an Antigravity-only suspension from a disabled Google Account and links to the review process for each.
 
 ### Where skills, rules, plugins and MCP settings go
 
