@@ -172,6 +172,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [GeminiReset](https://geminireset.com/history/) - Tracks public Antigravity quota-reset announcements.
 - [souhhcong/antigravity-context-intelligence](https://github.com/souhhcong/antigravity-context-intelligence) - Shows Antigravity context, cache, quota and cost in local views (`CLI`, `IDE`).
 - [Antigravity Resets](https://antigravityresets.com/en/antigravity-reset-history/) - Tracks Antigravity quota-reset notices and confirmed resets with a local-time calculator. Hosted, closed source.
+- [theagentplane/tokenops](https://github.com/theagentplane/tokenops/tree/main/integrations/antigravity) - Plugin that reads your local Antigravity chats and names the prompts that used the most tokens, why and what to change, with no model call. Opt-in hooks hold the first message after a break that would resend the whole chat uncached (`CLI` `IDE`).
 
 ## Safety
 
