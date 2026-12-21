@@ -172,6 +172,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [GeminiReset](https://geminireset.com/history/) - Tracks public Antigravity quota-reset announcements.
 - [souhhcong/antigravity-context-intelligence](https://github.com/souhhcong/antigravity-context-intelligence) - Shows Antigravity context, cache, quota and cost in local views (`CLI`, `IDE`).
 - [Antigravity Resets](https://antigravityresets.com/en/antigravity-reset-history/) - Tracks Antigravity quota-reset notices and confirmed resets with a local-time calculator. Hosted, closed source.
+- [ostrakon-app/antigravity-plugin](https://github.com/ostrakon-app/antigravity-plugin) - Hooks that send Antigravity session, tool, token and cost events to an Ostrakon server you host, for usage stats over time. Sends nothing until you set its URL and API key.
 
 ## Safety
 
