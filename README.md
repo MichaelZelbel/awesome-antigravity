@@ -172,6 +172,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [GeminiReset](https://geminireset.com/history/) - Tracks public Antigravity quota-reset announcements.
 - [souhhcong/antigravity-context-intelligence](https://github.com/souhhcong/antigravity-context-intelligence) - Shows Antigravity context, cache, quota and cost in local views (`CLI`, `IDE`).
 - [Antigravity Resets](https://antigravityresets.com/en/antigravity-reset-history/) - Tracks Antigravity quota-reset notices and confirmed resets with a local-time calculator. Hosted, closed source.
+- [atayilmaz28974-collab/token-meter](https://github.com/atayilmaz28974-collab/token-meter) - macOS menu bar app and local dashboard with Antigravity token totals and their cost at API list prices by model, next to Claude Code and Codex. Reads Antigravity's local databases read-only.
 
 ## Safety
 
