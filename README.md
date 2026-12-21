@@ -199,6 +199,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [phnx-labs/rush-mcp](https://github.com/phnx-labs/rush-mcp) - Antigravity plugin that hands a task to a cloud agent, several at once, each in its own cloud computer, and brings back a pull request, report, files or an answer. Hosted, needs a Rush account (`CLI`).
 - [drishya-dev/drishya](https://github.com/drishya-dev/drishya) - Local app that follows Antigravity sessions next to Claude Code and Codex ones, live or as a replay: the files read, the commands and their output, and the diffs written, beside your repository. Read-only for Antigravity.
 - [YanisYK/foxswarm](https://github.com/YanisYK/foxswarm) - Adaptive multi-agent swarm plugin for Antigravity that reframes prompts, runs 2 to 50+ parallel specialists with a 0-token preflight and 3-judge Jury, and provides a live 4-tab side panel and MCP App monitor.
+- [yerass11/chill](https://github.com/yerass11/chill) - Plugin that makes heavy iOS and Android builds from parallel agents wait their turn, so the computer stays cool and each simulator or emulator serves one build at a time.
 
 ## Fixes and quality of life
 
