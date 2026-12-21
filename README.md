@@ -111,6 +111,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [LogBrewCo/observability](https://github.com/LogBrewCo/observability) - Skills that help Antigravity debug logs, add error tracking and check releases. Hosted, needs a LogBrew account (`CLI`).
 - [keenableai/keenable-antigravity](https://github.com/keenableai/keenable-antigravity) - Lets Antigravity search the web and read pages as clean markdown through Keenable's hosted server, plus a skill for web lookups. Hosted; works without an account, or with your own API key (`CLI`, `IDE`).
 - [tubeagentkit/youtube-transcript-skills](https://github.com/tubeagentkit/youtube-transcript-skills) - Lets the agent get YouTube transcripts, search YouTube and browse channels and playlists through the GetYouTubeTranscript API. Hosted, paid API with a few free requests.
+- [haryai-com/nano-banana-skill](https://github.com/haryai-com/nano-banana-skill) - Lets the agent make and edit images with Google's Nano Banana 3 and shows the price before each one. Hosted, paid from a HaryAI balance (`CLI`).
 
 ## Spec-driven development
 
