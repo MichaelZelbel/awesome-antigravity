@@ -180,6 +180,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [q18270781127-ai/agy-guard](https://github.com/q18270781127-ai/agy-guard) - Blocks destructive Antigravity actions and keeps local restore points (`CLI` `IDE`).
 - [CQR-Cybersecurity-LLC/insomnia-mcp](https://github.com/CQR-Cybersecurity-LLC/insomnia-mcp) - Security scanning tools for Antigravity.
 - [0xheycat/prodseal](https://github.com/0xheycat/prodseal) - Checks an Antigravity project for production risks and supplies a hardening skill (`CLI`, `IDE`).
+- [SimplibotAI/mario-plugin](https://github.com/SimplibotAI/mario-plugin) - Tells the agent about breaches and flaws in the services and packages a project uses. Hosted, needs a Mario Radar account (`CLI`).
 
 ## Running several agents
 
