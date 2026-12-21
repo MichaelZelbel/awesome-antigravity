@@ -126,6 +126,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [minyaozhu/work-plan](https://github.com/minyaozhu/work-plan) - Keeps a task plan, handoffs between chats and project memory in a local database, and warns when two chats edit the same files (`IDE`).
 - [AncientiCe/palace-rs](https://github.com/AncientiCe/palace-rs) - Local memory for coding agents in one program and one SQLite file, with local embeddings and keyword plus vector search (`IDE`).
 - [WiseYaroslav28/antigravity-features-v2](https://github.com/WiseYaroslav28/antigravity-features-v2) - Adds local cross-chat memory and context tools to Antigravity 2.0 (`IDE`).
+- [AgentGraph](https://github.com/makerY666/AgentGraph) - Tracks pending dependencies and test evidence in a local task graph, counting each deliverable once across nested phases.
 - [Riho-He/antigravity-compaction-guard](https://github.com/Riho-He/antigravity-compaction-guard) - Warns before Antigravity context compaction and prepares a session handoff (`IDE`).
 - [huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain) - Obsidian vault the agent uses as long-term memory: 49 skills in `.agents/skills/` file braindumps, meeting notes and people profiles as Markdown in Git.
 
