@@ -211,6 +211,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [Arnav8452/atom](https://github.com/Arnav8452/atom) - Adds a pixel mascot that shows Antigravity activity and quota status (`CLI` `IDE`).
 - [lukeinx/agy-remote-wecom](https://github.com/lukeinx/agy-remote-wecom) - Control Antigravity CLI sessions on your Mac from WeCom on your phone: resume sessions, send files, approve tool calls. Chinese interface (`CLI`).
 - [yuanwansi/antigravity-zh-cn](https://github.com/yuanwansi/antigravity-zh-cn) - Translates the Antigravity 2.0 interface into Simplified Chinese by patching the app, and restores the original from a backup.
+- [shitou2226/antigravity-sync](https://github.com/shitou2226/antigravity-sync) - Matches Simplified Chinese resources to the installed Antigravity version on Windows and updates selected plugins after the app closes.
 - [GHSaiMo/antigravity-mobile](https://github.com/GHSaiMo/antigravity-mobile) - Multigravity: watch and approve your Antigravity sessions from an iPhone, an Android phone or a browser, through a small gateway on your computer (`CLI` `IDE`).
 - [loginov-kirill/antigravity-remote](https://github.com/loginov-kirill/antigravity-remote) - Watch Antigravity sessions and approve tool calls from Apple devices through a local Mac bridge (`IDE`).
 - [RickyL-2000/local-html-preview](https://github.com/RickyL-2000/local-html-preview) - Previews local HTML files and their assets in the Antigravity side panel (`IDE`).
