@@ -155,6 +155,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [tddworks/ClaudeBar](https://github.com/tddworks/ClaudeBar) - macOS menu bar monitor for Claude, Codex, Antigravity and Gemini.
 - [jungdosa/QuotaDock](https://github.com/jungdosa/QuotaDock) - Windows desktop widget showing Antigravity quotas next to Claude Code and Codex, each with its reset time. Reads the IDE's local language server, so checking costs no quota (`IDE`).
 - [wassim-azi/agy-powerline](https://github.com/wassim-azi/agy-powerline) - Status line for the Antigravity CLI with live 5-hour and 7-day quota meters, the model in use, context and Git branch (`CLI`).
+- [silidev/antigravity-quota-hook](https://github.com/silidev/antigravity-quota-hook) - PostInvocation hook that displays remaining weekly quota, percentage-point delta, duration, and reset countdown inline in chat (`CLI`).
 - [vladsboev-web/chat_tokens](https://github.com/vladsboev-web/chat_tokens) - Side panel for Antigravity 2.0 that shows how full the context is and offers a one-click handoff prompt, plus a `/ctx` command that costs no tokens.
 - [vladsboev-web/ContextRing](https://github.com/vladsboev-web/ContextRing) - macOS ring and menu bar monitor for how full the context of Antigravity 2.0 is, with 24-hour and 7-day stats. Reads local files only.
 - [Staaaying/ag-vario](https://github.com/Staaaying/ag-vario) - Read-only macOS overlay for Antigravity 2.0 with tokens, context, subagents and quota for each pane, and a 30-day usage heatmap.
@@ -214,6 +215,9 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [Arnav8452/atom](https://github.com/Arnav8452/atom) - Adds a pixel mascot that shows Antigravity activity and quota status (`CLI` `IDE`).
 - [lukeinx/agy-remote-wecom](https://github.com/lukeinx/agy-remote-wecom) - Control Antigravity CLI sessions on your Mac from WeCom on your phone: resume sessions, send files, approve tool calls. Chinese interface (`CLI`).
 - [yuanwansi/antigravity-zh-cn](https://github.com/yuanwansi/antigravity-zh-cn) - Translates the Antigravity 2.0 interface into Simplified Chinese by patching the app, and restores the original from a backup.
+- [silidev/agy-model-switch](https://github.com/silidev/agy-model-switch) - One-key model and thinking-effort switcher on Windows via AutoHotkey v2 and UI Automation (`IDE`).
+- [silidev/antigravity-GUI-viewer](https://github.com/silidev/antigravity-GUI-viewer) - Plugin and Windows CLI toolkit to detect hidden exebox-* GUI windows, switch desktops, or launch visibly on WinSta0\Default (`CLI`).
+- [silidev/agyIdleTasks](https://github.com/silidev/agyIdleTasks) - Scheduled Windows runner that executes queued Antigravity tasks from a Markdown checklist while your PC is idle (`CLI`).
 - [GHSaiMo/antigravity-mobile](https://github.com/GHSaiMo/antigravity-mobile) - Multigravity: watch and approve your Antigravity sessions from an iPhone, an Android phone or a browser, through a small gateway on your computer (`CLI` `IDE`).
 - [loginov-kirill/antigravity-remote](https://github.com/loginov-kirill/antigravity-remote) - Watch Antigravity sessions and approve tool calls from Apple devices through a local Mac bridge (`IDE`).
 - [RickyL-2000/local-html-preview](https://github.com/RickyL-2000/local-html-preview) - Previews local HTML files and their assets in the Antigravity side panel (`IDE`).
@@ -277,6 +281,7 @@ Compiled on 2026-09-21 from the most discussed threads on Google's own [issue tr
 - [ZhangYu-zjut/awesome-Antigravity](https://github.com/ZhangYu-zjut/awesome-Antigravity) - A guide-style list with a focus on tuning agents and rate limits.
 - [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) - Written for Claude, but most of these skills load in Antigravity unchanged.
 - [biTQ-m/awesome-antigravity-plugins](https://github.com/biTQ-m/awesome-antigravity-plugins) - English and Chinese directory of Antigravity plugins and extensions.
+- [silidev/agyTools](https://github.com/silidev/agyTools) - Curated index of Windows-focused Antigravity plugins, hooks, and utilities (also searchable at [silidev.github.io](https://silidev.github.io/#antigravity)).
 
 ## Community
 
