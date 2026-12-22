@@ -202,6 +202,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [drishya-dev/drishya](https://github.com/drishya-dev/drishya) - Follows and replays Antigravity and other coding agent sessions in a local app. Read-only for Antigravity.
 - [YanisYK/foxswarm](https://github.com/YanisYK/foxswarm) - Runs parallel specialist agents and monitors their work in Antigravity.
 - [yerass11/chill](https://github.com/yerass11/chill) - Queues iOS and Android builds from parallel agents so they run one at a time.
+- [pungme/superagent-desktop](https://github.com/pungme/superagent-desktop) - Desktop app for macOS (Windows in beta) that runs the Antigravity CLI, Claude Code and Codex in parallel, each agent on its own Git worktree, with one chat that splits work across them and a built-in browser (`CLI`).
 
 ## Fixes and quality of life
 
