@@ -172,6 +172,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [GeminiReset](https://geminireset.com/history/) - Tracks public Antigravity quota-reset announcements.
 - [souhhcong/antigravity-context-intelligence](https://github.com/souhhcong/antigravity-context-intelligence) - Shows Antigravity context, cache, quota and cost in local views (`CLI`, `IDE`).
 - [Antigravity Resets](https://antigravityresets.com/en/antigravity-reset-history/) - Tracks Antigravity quota-reset notices and confirmed resets with a local-time calculator. Hosted, closed source.
+- [antigravity-resets.com](https://antigravity-resets.com/) - Tracks public Antigravity quota-reset announcements, with reset history, browser, Telegram and email alerts, a free JSON API and an MCP server. Open source.
 
 ## Safety
 
