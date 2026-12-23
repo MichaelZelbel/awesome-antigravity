@@ -172,6 +172,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [GeminiReset](https://geminireset.com/history/) - Tracks public Antigravity quota-reset announcements.
 - [souhhcong/antigravity-context-intelligence](https://github.com/souhhcong/antigravity-context-intelligence) - Shows Antigravity context, cache, quota and cost in local views (`CLI`, `IDE`).
 - [Antigravity Resets](https://antigravityresets.com/en/antigravity-reset-history/) - Tracks Antigravity quota-reset notices and confirmed resets with a local-time calculator. Hosted, closed source.
+- [benthompsondev/usageloop](https://github.com/benthompsondev/usageloop) - Windows and Linux tray app that reads local Antigravity quotas alongside Codex and Claude Code, with optional Gemini window scheduling on Windows (off by default).
 
 ## Safety
 
