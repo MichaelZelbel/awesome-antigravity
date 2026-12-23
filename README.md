@@ -86,6 +86,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [sipki-tech/antigravity-meta-plugin-kit](https://github.com/sipki-tech/antigravity-meta-plugin-kit) - Toolkit for building and checking Antigravity plugins (`CLI`, `IDE`).
 - [sipki-tech/antigravity-migrate-kit](https://github.com/sipki-tech/antigravity-migrate-kit) - Migrates Claude Code setups to Antigravity with a sandbox and rollback (`CLI`, `IDE`).
 - [zColdWater/omniforge-skills](https://github.com/zColdWater/omniforge-skills) - 50 read-only checks to run before a launch: web and Supabase security, email DNS records, domain and trademark lookups (`CLI`).
+- [sands321/clyde-ad-toolkit](https://github.com/sands321/clyde-ad-toolkit) - MIT Antigravity plugin with three skills connecting hosted Apify MCP servers for public video ad storyboarding and landing-page visual QA; Apify usage is pay-per-event (`CLI`, `IDE`).
 - [Aident Loadout](https://aident.ai) - Hosted service that gives an agent 400+ ready-made skills and the apps you connect once, through an MCP server, a CLI or an [Agent Skill](https://github.com/Aident-AI/aident-skill). Closed source, pay-as-you-go.
 - [Antigravity Skills](https://antigravityskills.com/skills) - Hosted directory of Antigravity skills. Closed source, needs a Google account and is paid after the first download.
 - [magichourhq/skills](https://github.com/magichourhq/skills) - Skills for making video, images and audio with Magic Hour. Hosted, paid, needs a Magic Hour account.
@@ -220,6 +221,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [isdou/antigravity-isdou-theme](https://github.com/isdou/antigravity-isdou-theme) - Adds themes, Chinese localization and a quota display to Antigravity 2.0 (`IDE`).
 - [pzpupu/agy-run](https://github.com/pzpupu/agy-run) - Adds a side-panel task launcher to Antigravity projects (`IDE`).
 - [chenshi723/hachineo](https://github.com/chenshi723/hachineo) - Runs the Antigravity CLI on Android phones and tablets (`CLI`).
+- [sands321/clyde-antigravity-themes](https://github.com/sands321/clyde-antigravity-themes) - Eleven MIT-licensed WCAG AA native animated SVG themes across 8 worlds for Antigravity v2.42+ and matching CLI JSON schemes (`CLI`, `IDE`).
 - [Vort3x-k/agy-stickers](https://github.com/Vort3x-k/agy-stickers) - Adds meme and GIF conversations to Antigravity chat.
 - [shitou2226/antigravity-sync](https://github.com/shitou2226/antigravity-sync) - Matches Simplified Chinese resources to Antigravity on Windows and updates selected plugins.
 - [dellanio/antigravity-spacetime](https://github.com/dellanio/antigravity-spacetime) - Adds animated space-themed wallpapers to Antigravity Home and Chat.
