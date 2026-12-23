@@ -133,6 +133,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [Riho-He/antigravity-compaction-guard](https://github.com/Riho-He/antigravity-compaction-guard) - Warns before Antigravity context compaction and prepares a session handoff (`IDE`).
 - [huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain) - Uses an Obsidian vault as long-term agent memory for notes and people profiles.
 - [makerY666/AgentGraph](https://github.com/makerY666/AgentGraph) - Tracks dependencies and test evidence in a local task graph.
+- [DomiAi2026/memory-cloud](https://github.com/DomiAi2026/memory-cloud) - Cross-Agent shared cloud memory for Google Antigravity, Claude Code, Codex, Cursor and other AI Agents, through an MCP server and the memcloud CLI.
 
 ## Code intelligence
 
