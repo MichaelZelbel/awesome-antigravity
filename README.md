@@ -160,6 +160,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [Staaaying/ag-vario](https://github.com/Staaaying/ag-vario) - Read-only macOS overlay for Antigravity 2.0 with tokens, context, subagents and quota for each pane, and a 30-day usage heatmap.
 - [Antigravity Reset](https://antigravityreset.com/) - Hosted history of public quota-reset announcements.
 - [Gemini Resets](https://gemini-resets.com/?ref=gh-awesome-antigravity) - Hosted tracker of Gemini and Antigravity quota-reset announcements.
+- [GeminiReset.net](https://www.geminireset.net/) - Hosted ledger of public Antigravity Gemini quota-reset announcements, each linked to its original post, with a free keyless JSON API, RSS feed and iCal calendar.
 - [NileDD/antigravity-resets](https://github.com/NileDD/antigravity-resets) - Tracks public Antigravity quota-reset announcements and sends alerts.
 - [sb1733831438-maker/gravity-hud](https://github.com/sb1733831438-maker/gravity-hud) - Shows agent activity, context and quota in the Antigravity CLI status line (`CLI`).
 - [qiudai0627/agy-usage](https://github.com/qiudai0627/agy-usage) - Shows Antigravity quota use and reset times in local dashboards and status lines (`CLI` `IDE`).
