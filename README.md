@@ -90,6 +90,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [Antigravity Skills](https://antigravityskills.com/skills) - Hosted directory of Antigravity skills. Closed source, needs a Google account and is paid after the first download.
 - [magichourhq/skills](https://github.com/magichourhq/skills) - Skills for making video, images and audio with Magic Hour. Hosted, paid, needs a Magic Hour account.
 - [gdfsdjj145/awesome-game-skill](https://github.com/gdfsdjj145/awesome-game-skill) - Game development skills for sprites, game feel, shaders and combat. Optional paid packs (`CLI`, `IDE`).
+- [gdfsdjj145/starveil-comic-skill](https://github.com/gdfsdjj145/starveil-comic-skill) - Six skills for planning comic panels, turning changelogs into four-panel strips, repairing speech bubbles and translating manga pages. Optional hosted rendering CLI and MCP server, free first page (`CLI`, `IDE`).
 
 ## Single skills worth installing
 
