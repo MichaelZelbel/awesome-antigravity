@@ -221,7 +221,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [isdou/antigravity-isdou-theme](https://github.com/isdou/antigravity-isdou-theme) - Adds themes, Chinese localization and a quota display to Antigravity 2.0 (`IDE`).
 - [pzpupu/agy-run](https://github.com/pzpupu/agy-run) - Adds a side-panel task launcher to Antigravity projects (`IDE`).
 - [chenshi723/hachineo](https://github.com/chenshi723/hachineo) - Runs the Antigravity CLI on Android phones and tablets (`CLI`).
-- [sands321/clyde-antigravity-themes](https://github.com/sands321/clyde-antigravity-themes) - Four MIT-licensed WCAG AA native animated SVG themes for Antigravity v2.42+ and the CLI, with an optional paid Pro pack (`CLI`, `IDE`).
+- [sands321/clyde-antigravity-themes](https://github.com/sands321/clyde-antigravity-themes) - Eleven MIT-licensed WCAG AA native animated SVG themes across 8 worlds for Antigravity v2.42+ and matching CLI JSON schemes (`CLI`, `IDE`).
 - [Vort3x-k/agy-stickers](https://github.com/Vort3x-k/agy-stickers) - Adds meme and GIF conversations to Antigravity chat.
 - [shitou2226/antigravity-sync](https://github.com/shitou2226/antigravity-sync) - Matches Simplified Chinese resources to Antigravity on Windows and updates selected plugins.
 - [dellanio/antigravity-spacetime](https://github.com/dellanio/antigravity-spacetime) - Adds animated space-themed wallpapers to Antigravity Home and Chat.
