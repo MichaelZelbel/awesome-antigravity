@@ -223,6 +223,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [Vort3x-k/agy-stickers](https://github.com/Vort3x-k/agy-stickers) - Adds meme and GIF conversations to Antigravity chat.
 - [shitou2226/antigravity-sync](https://github.com/shitou2226/antigravity-sync) - Matches Simplified Chinese resources to Antigravity on Windows and updates selected plugins.
 - [dellanio/antigravity-spacetime](https://github.com/dellanio/antigravity-spacetime) - Adds animated space-themed wallpapers to Antigravity Home and Chat.
+- [anbs01/antigravity-chat-share-image](https://github.com/anbs01/antigravity-chat-share-image) - Exports local Antigravity conversations into 750px Retina dark/light image cards with syntax highlighting and 4,000px smart multi-card slicing, 100% offline (`IDE`).
 
 ## Known CLI problems
 
