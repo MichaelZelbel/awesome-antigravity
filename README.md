@@ -113,6 +113,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [keenableai/keenable-antigravity](https://github.com/keenableai/keenable-antigravity) - Lets Antigravity search the web and read pages through Keenable. Hosted (`CLI`, `IDE`).
 - [tubeagentkit/youtube-transcript-skills](https://github.com/tubeagentkit/youtube-transcript-skills) - Lets an agent get YouTube transcripts and search channels and playlists. Hosted, paid API, needs a GetYouTubeTranscript account.
 - [haryai-com/nano-banana-skill](https://github.com/haryai-com/nano-banana-skill) - Makes and edits images with Google's Nano Banana and shows the price beforehand. Hosted, paid, needs a HaryAI account (`CLI`).
+- [Aono255/agy-haqi](https://github.com/Aono255/agy-haqi) - Anti-sycophancy plugin and zero-history blind-critic subagent for architecture and subjective design reviews, with persistent Spinosaurus mode and one-shot `hiss`/`spino`/`老吴`/`内个` triggers (`CLI`, `IDE`).
 
 ## Spec-driven development
 
