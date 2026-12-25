@@ -119,7 +119,6 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [gemini-cli-extensions/conductor](https://github.com/gemini-cli-extensions/conductor) - Specify, plan, then implement. Works in Antigravity and Claude Code (`CLI`).
 - [gotalab/cc-sdd](https://github.com/gotalab/cc-sdd) - A small harness that turns an approved spec into a long autonomous run.
 - [wjgoarxiv/litgravity](https://github.com/wjgoarxiv/litgravity) - Start a request with `lit` and the Antigravity CLI plans it, builds it with tests, reviews it and closes it with a handoff note (`CLI`).
-- [shinpr/antigravity-workflows](https://github.com/shinpr/antigravity-workflows) - Agents implement and review a change. The main agent uses the scope you agreed on to decide which findings to fix (`CLI`).
 
 ## Memory and context
 
@@ -203,6 +202,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [drishya-dev/drishya](https://github.com/drishya-dev/drishya) - Follows and replays Antigravity and other coding agent sessions in a local app. Read-only for Antigravity.
 - [YanisYK/foxswarm](https://github.com/YanisYK/foxswarm) - Runs parallel specialist agents and monitors their work in Antigravity.
 - [yerass11/chill](https://github.com/yerass11/chill) - Queues iOS and Android builds from parallel agents so they run one at a time.
+- [shinpr/antigravity-workflows](https://github.com/shinpr/antigravity-workflows) - Have agents implement and review a change without turning every review suggestion into code you have to maintain (`CLI`).
 
 ## Fixes and quality of life
 
