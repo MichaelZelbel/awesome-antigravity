@@ -202,6 +202,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [drishya-dev/drishya](https://github.com/drishya-dev/drishya) - Follows and replays Antigravity and other coding agent sessions in a local app. Read-only for Antigravity.
 - [YanisYK/foxswarm](https://github.com/YanisYK/foxswarm) - Runs parallel specialist agents and monitors their work in Antigravity.
 - [yerass11/chill](https://github.com/yerass11/chill) - Queues iOS and Android builds from parallel agents so they run one at a time.
+- [kks2385/antigravity-codex-pair](https://github.com/kks2385/antigravity-codex-pair) - Connects Antigravity and local OpenAI Codex in both directions with a live side panel, isolated Git drafts, code review and an MCP App console.
 
 ## Fixes and quality of life
 
