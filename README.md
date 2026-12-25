@@ -223,6 +223,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [Vort3x-k/agy-stickers](https://github.com/Vort3x-k/agy-stickers) - Adds meme and GIF conversations to Antigravity chat.
 - [shitou2226/antigravity-sync](https://github.com/shitou2226/antigravity-sync) - Matches Simplified Chinese resources to Antigravity on Windows and updates selected plugins.
 - [dellanio/antigravity-spacetime](https://github.com/dellanio/antigravity-spacetime) - Adds animated space-themed wallpapers to Antigravity Home and Chat.
+- [dingjiai/agent-onboard](https://github.com/dingjiai/agent-onboard) - One-command installer and configurator for Antigravity CLI (also Codex and Claude Code) on Windows, macOS, and Linux, without WSL or admin rights; bring your own API key (`CLI`).
 
 ## Known CLI problems
 
