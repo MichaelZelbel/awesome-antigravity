@@ -172,6 +172,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [GeminiReset](https://geminireset.com/history/) - Tracks public Antigravity quota-reset announcements.
 - [souhhcong/antigravity-context-intelligence](https://github.com/souhhcong/antigravity-context-intelligence) - Shows Antigravity context, cache, quota and cost in local views (`CLI`, `IDE`).
 - [Antigravity Resets](https://antigravityresets.com/en/antigravity-reset-history/) - Tracks Antigravity quota-reset notices and confirmed resets with a local-time calculator. Hosted, closed source.
+- [yehancha/antigravity-limit-notifier](https://github.com/yehancha/antigravity-limit-notifier) - Checks `agy usage --json` on an OS-native schedule (`launchd`, `systemd --user`, Task Scheduler) against an even-usage safe floor and sends desktop notifications with projected blocked-by and safe-to-resume times (`CLI`).
 
 ## Safety
 
