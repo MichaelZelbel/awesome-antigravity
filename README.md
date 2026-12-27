@@ -143,6 +143,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) - Lets the agent batch searches, outline symbols, edit several files and run checks in one step, so a task takes fewer turns and tokens (`CLI` `IDE`).
 - [gurodino/code-atlas](https://github.com/gurodino/code-atlas) - Shows code dependencies and the likely impact of a change in Antigravity (`CLI`, `IDE`).
 - [Lacuna Research MCP](https://github.com/tiptreesystems/lacuna-research-mcp) - Searches machine-learning papers and their code repositories from Antigravity (`CLI`, `IDE`).
+- [ngdtin979/antigravity-cli-rules](https://github.com/ngdtin979/antigravity-cli-rules) - Nine-tool `stdio` MCP server in `x86_64` NASM Assembly for batched search and edits, terminal output compression, local BM25 context search and a PageRank code graph, plus 14 engineering skills (`CLI`, `IDE`).
 
 ## Quota and usage monitors
 
