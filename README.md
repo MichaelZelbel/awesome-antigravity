@@ -212,6 +212,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [yerass11/chill](https://github.com/yerass11/chill) - Queues iOS and Android builds from parallel agents so they run one at a time.
 - [z5396120-maker/edgedock](https://github.com/z5396120-maker/edgedock) - macOS screen-edge rail that shows Antigravity, Claude Code and Codex sessions side by side: which are working, done or waiting for you, with quotas and reset times.
 - [shinpr/antigravity-workflows](https://github.com/shinpr/antigravity-workflows) - Have agents implement and review a change without turning every review suggestion into code you have to maintain (`CLI`).
+- [Plex AI](https://github.com/pnetcloud/plex-ai) - Configures specialist subagents, model profiles, and task handoffs for use in Antigravity (`CLI`).
 
 ## Fixes and quality of life
 
