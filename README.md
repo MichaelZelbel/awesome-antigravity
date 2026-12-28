@@ -236,6 +236,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [anbs01/antigravity-chat-share-image](https://github.com/anbs01/antigravity-chat-share-image) - Exports local Antigravity conversations into 750px Retina dark/light image cards with syntax highlighting and 4,000px smart multi-card slicing, 100% offline (`IDE`).
 - [ME262SSER/agy-lucid-studio](https://github.com/ME262SSER/agy-lucid-studio) - Full-canvas live video and image wallpapers, SVG Liquid Glass refraction, context/speed/quota dock, and 4-view token and cost monitor for Antigravity 2.x Desktop without modifying `app.asar` (`IDE`).
 - [dellanio/antigravity-jellyfish-blue](https://github.com/dellanio/antigravity-jellyfish-blue) - Adds animated deep-sea jellyfish wallpapers and a dark blue palette to Antigravity Home and Chat.
+- [dingjiai/agent-onboard](https://github.com/dingjiai/agent-onboard) - One-command installer and configurator for Antigravity CLI (also Codex and Claude Code) on Windows, macOS, and Linux, without WSL or admin rights; bring your own API key (`CLI`).
 
 ## Known CLI problems
 
