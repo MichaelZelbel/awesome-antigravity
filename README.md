@@ -235,6 +235,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [dellanio/antigravity-spacetime](https://github.com/dellanio/antigravity-spacetime) - Adds animated space-themed wallpapers to Antigravity Home and Chat.
 - [anbs01/antigravity-chat-share-image](https://github.com/anbs01/antigravity-chat-share-image) - Exports local Antigravity conversations into 750px Retina dark/light image cards with syntax highlighting and 4,000px smart multi-card slicing, 100% offline (`IDE`).
 - [ME262SSER/agy-lucid-studio](https://github.com/ME262SSER/agy-lucid-studio) - Full-canvas live video and image wallpapers, SVG Liquid Glass refraction, context/speed/quota dock, and 4-view token and cost monitor for Antigravity 2.x Desktop without modifying `app.asar` (`IDE`).
+- [dellanio/antigravity-jellyfish-blue](https://github.com/dellanio/antigravity-jellyfish-blue) - Adds animated deep-sea jellyfish wallpapers and a dark blue palette to Antigravity Home and Chat.
 
 ## Known CLI problems
 
