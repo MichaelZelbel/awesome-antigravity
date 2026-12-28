@@ -179,6 +179,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [Antigravity Resets](https://antigravityresets.com/en/antigravity-reset-history/) - Tracks Antigravity quota-reset notices and confirmed resets with a local-time calculator. Hosted, closed source.
 - [ostrakon-app/antigravity-plugin](https://github.com/ostrakon-app/antigravity-plugin) - Hooks that send Antigravity session, tool, token and cost events to an Ostrakon server you host, for usage stats over time. Sends nothing until you set its URL and API key.
 - [antigravity-resets.com](https://antigravity-resets.com/) - Tracks public Antigravity quota-reset announcements, with reset history, browser, Telegram and email alerts, a free JSON API and an MCP server. Open source.
+- [yehancha/antigravity-limit-notifier](https://github.com/yehancha/antigravity-limit-notifier) - Checks `agy usage --json` on an OS-native schedule (`launchd`, `systemd --user`, Task Scheduler) against an even-usage safe floor and sends desktop notifications with projected blocked-by and safe-to-resume times (`CLI`).
 
 ## Safety
 
