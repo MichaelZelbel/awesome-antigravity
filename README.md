@@ -115,6 +115,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [tubeagentkit/youtube-transcript-skills](https://github.com/tubeagentkit/youtube-transcript-skills) - Lets an agent get YouTube transcripts and search channels and playlists. Hosted, paid API, needs a GetYouTubeTranscript account.
 - [haryai-com/nano-banana-skill](https://github.com/haryai-com/nano-banana-skill) - Makes and edits images with Google's Nano Banana and shows the price beforehand. Hosted, paid, needs a HaryAI account (`CLI`).
 - [95xp4qk8y5-code/axivault-mcp-toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) - Disassembles EVM and EIP-7702 bytecode, scans MCP tool lists for prompt-injection poisoning, and checks package CVEs in OSV and EPSS locally, with an optional hosted x402 Web3 and DeFi MCP server (`CLI`).
+- [Aono255/agy-haqi](https://github.com/Aono255/agy-haqi) - Anti-sycophancy plugin and zero-history blind-critic subagent for architecture and subjective design reviews, with persistent Spinosaurus mode and one-shot `hiss`/`spino`/`老吴`/`内个` triggers (`CLI`, `IDE`).
 
 ## Spec-driven development
 
