@@ -207,6 +207,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [gerdr-dev/gerdr](https://github.com/gerdr-dev/gerdr) - Runs Antigravity CLI and other coding agents together in one interface (`CLI`).
 - [sipki-tech/antigravity-research-kit](https://github.com/sipki-tech/antigravity-research-kit) - Runs a research team with parallel scouts and a citation check in Antigravity (`CLI`, `IDE`).
 - [furkanyesildag/headagent](https://github.com/furkanyesildag/headagent) - Runs Antigravity alongside other coding agents in one team (`CLI`).
+- [ambernova/AgentMeshMessenger](https://github.com/ambernova/AgentMeshMessenger) - Local-first SQLite WAL message bus connecting Antigravity, Claude Code, Codex and Cursor across separate repositories, with an MCP App inbox, workflow analytics, active push sidecar, lifecycle hooks and human approval gates (`CLI`).
 - [phnx-labs/rush-mcp](https://github.com/phnx-labs/rush-mcp) - Sends tasks to parallel cloud agents and returns their work. Hosted, pay-as-you-go, needs a Rush account (`CLI`).
 - [drishya-dev/drishya](https://github.com/drishya-dev/drishya) - Follows and replays Antigravity and other coding agent sessions in a local app. Read-only for Antigravity.
 - [YanisYK/foxswarm](https://github.com/YanisYK/foxswarm) - Runs parallel specialist agents and monitors their work in Antigravity.
