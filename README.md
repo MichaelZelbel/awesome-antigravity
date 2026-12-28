@@ -113,6 +113,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [keenableai/keenable-antigravity](https://github.com/keenableai/keenable-antigravity) - Lets Antigravity search the web and read pages through Keenable. Hosted (`CLI`, `IDE`).
 - [tubeagentkit/youtube-transcript-skills](https://github.com/tubeagentkit/youtube-transcript-skills) - Lets an agent get YouTube transcripts and search channels and playlists. Hosted, paid API, needs a GetYouTubeTranscript account.
 - [haryai-com/nano-banana-skill](https://github.com/haryai-com/nano-banana-skill) - Makes and edits images with Google's Nano Banana and shows the price beforehand. Hosted, paid, needs a HaryAI account (`CLI`).
+- [coderockers/netapi-mcp](https://github.com/coderockers/netapi-mcp) - Hosted MCP server with figures on all registered domains by TLD, registrar and DNS provider, a search in newly registered ones and a check for compromised domains and IPs. No account needed for these tools.
 
 ## Spec-driven development
 
