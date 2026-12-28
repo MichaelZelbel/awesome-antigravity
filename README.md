@@ -118,6 +118,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 
 ## Spec-driven development
 
+- [tokenomics](https://github.com/z99wE/tokenomics-plugin) - Gamification and token-budget tracking plugin for AI agent CLIs (Hermes, Antigravity, Claude Code): streaks, achievements, cost dashboards.
 - [gemini-cli-extensions/conductor](https://github.com/gemini-cli-extensions/conductor) - Specify, plan, then implement. Works in Antigravity and Claude Code (`CLI`).
 - [gotalab/cc-sdd](https://github.com/gotalab/cc-sdd) - A small harness that turns an approved spec into a long autonomous run.
 - [wjgoarxiv/litgravity](https://github.com/wjgoarxiv/litgravity) - Start a request with `lit` and the Antigravity CLI plans it, builds it with tests, reviews it and closes it with a handoff note (`CLI`).
