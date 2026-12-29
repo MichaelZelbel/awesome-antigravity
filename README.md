@@ -215,6 +215,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [shinpr/antigravity-workflows](https://github.com/shinpr/antigravity-workflows) - Have agents implement and review a change without turning every review suggestion into code you have to maintain (`CLI`).
 - [pnetcloud/plex-ai](https://github.com/pnetcloud/plex-ai) - Coordinates specialist agents and model profiles in Antigravity (`CLI`).
 - [ambernova/AgentMeshMessenger](https://github.com/ambernova/AgentMeshMessenger) - Lets coding agents exchange messages across repositories through a local message bus (`CLI`).
+- [magalz/ignis-swarm](https://github.com/magalz/ignis-swarm) - Shows a `/swarm` run as a board and a graph you can replay, adds optional workers on Claude Code or your own API key, and ends with a review that sees only the diff (`CLI`).
 
 ## Fixes and quality of life
 
