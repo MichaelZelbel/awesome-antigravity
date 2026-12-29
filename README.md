@@ -116,6 +116,8 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [haryai-com/nano-banana-skill](https://github.com/haryai-com/nano-banana-skill) - Makes and edits images with Google's Nano Banana and shows the price beforehand. Hosted, paid, needs a HaryAI account (`CLI`).
 - [Aono255/agy-haqi](https://github.com/Aono255/agy-haqi) - Gives Antigravity a critical review mode and a blind design reviewer.
 
+- [outprinted/outprinted](https://github.com/outprinted/outprinted) - Local parametric CAD workbench and MCP server for 3D printing: writes editable `build123d` Python with printability checks, local MuJoCo physics & FEA (beta), phone caliper sheets, and embedded OrcaSlicer. Has a native Antigravity plugin (`agy plugin install https://github.com/outprinted/outprinted/tree/main/plugin`) (`CLI`).
+
 ## Spec-driven development
 
 - [gemini-cli-extensions/conductor](https://github.com/gemini-cli-extensions/conductor) - Specify, plan, then implement. Works in Antigravity and Claude Code (`CLI`).
