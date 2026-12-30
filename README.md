@@ -240,6 +240,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [ME262SSER/agy-lucid-studio](https://github.com/ME262SSER/agy-lucid-studio) - Adds wallpapers and a usage monitor to Antigravity 2.0.
 - [dellanio/antigravity-jellyfish-blue](https://github.com/dellanio/antigravity-jellyfish-blue) - Adds animated deep-sea jellyfish wallpapers and a dark blue palette to Antigravity Home and Chat.
 - [dingjiai/agent-onboard](https://github.com/dingjiai/agent-onboard) - Installs and configures Antigravity CLI and other coding agents on Windows, macOS and Linux (`CLI`).
+- [boymep/agy-code](https://github.com/boymep/agy-code) - Native VS Code extension for Antigravity CLI (`agy acp --stdio`) with multi-tab chat, session manager, native diffs, 5h/7d quota monitors, and built-in `/models`, `/mcp`, `/permissions`, and `/remote` panels (`CLI`).
 
 ## Known CLI problems
 
