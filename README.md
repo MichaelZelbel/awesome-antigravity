@@ -239,6 +239,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [anbs01/antigravity-chat-share-image](https://github.com/anbs01/antigravity-chat-share-image) - Exports Antigravity conversations as image cards locally (`IDE`).
 - [ME262SSER/agy-lucid-studio](https://github.com/ME262SSER/agy-lucid-studio) - Adds wallpapers and a usage monitor to Antigravity 2.0.
 - [dellanio/antigravity-jellyfish-blue](https://github.com/dellanio/antigravity-jellyfish-blue) - Adds animated deep-sea jellyfish wallpapers and a dark blue palette to Antigravity Home and Chat.
+- [yuzhiqiang1993/antigravity-themes](https://github.com/yuzhiqiang1993/antigravity-themes) - Open-source community registry of dual-mode light and dark themes, animated CSS SVG wallpapers, and declarative pixel sprites for Antigravity App.
 - [dingjiai/agent-onboard](https://github.com/dingjiai/agent-onboard) - Installs and configures Antigravity CLI and other coding agents on Windows, macOS and Linux (`CLI`).
 
 ## Known CLI problems
