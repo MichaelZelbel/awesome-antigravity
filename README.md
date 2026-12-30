@@ -179,6 +179,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [antigravity-resets.com](https://antigravity-resets.com/) - Tracks public Antigravity quota-reset announcements and sends alerts. Hosted.
 - [yehancha/antigravity-limit-notifier](https://github.com/yehancha/antigravity-limit-notifier) - Warns when Antigravity quota use is ahead of an even pace (`CLI`).
 - [GeminiReset.net](https://www.geminireset.net/) - Tracks public Antigravity quota-reset announcements. Hosted.
+- [sv26000/antigravity-usage-limit-widget](https://github.com/sv26000/antigravity-usage-limit-widget) - Always-on floating desktop widget and system tray monitor for Antigravity CLI 5-hour and weekly quotas with reset countdowns, burn-rate pace ticks, themes, and low-quota alerts (`CLI`).
 
 ## Safety
 
