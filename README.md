@@ -115,6 +115,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [tubeagentkit/youtube-transcript-skills](https://github.com/tubeagentkit/youtube-transcript-skills) - Lets an agent get YouTube transcripts and search channels and playlists. Hosted, paid API, needs a GetYouTubeTranscript account.
 - [haryai-com/nano-banana-skill](https://github.com/haryai-com/nano-banana-skill) - Makes and edits images with Google's Nano Banana and shows the price beforehand. Hosted, paid, needs a HaryAI account (`CLI`).
 - [Aono255/agy-haqi](https://github.com/Aono255/agy-haqi) - Gives Antigravity a critical review mode and a blind design reviewer.
+- [mdanikhasan-me/bangla-humanizer](https://github.com/mdanikhasan-me/bangla-humanizer) - Rewrites robotic Bengali AI drafts and Banglish into natural Bangladeshi Bangla (`bn-BD`), with a deterministic Python punctuation and script checker (`MIT`).
 
 ## Spec-driven development
 
