@@ -240,6 +240,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [ME262SSER/agy-lucid-studio](https://github.com/ME262SSER/agy-lucid-studio) - Adds wallpapers and a usage monitor to Antigravity 2.0.
 - [dellanio/antigravity-jellyfish-blue](https://github.com/dellanio/antigravity-jellyfish-blue) - Adds animated deep-sea jellyfish wallpapers and a dark blue palette to Antigravity Home and Chat.
 - [dingjiai/agent-onboard](https://github.com/dingjiai/agent-onboard) - Installs and configures Antigravity CLI and other coding agents on Windows, macOS and Linux (`CLI`).
+- [threadshare/antigravity-model-watchdog](https://github.com/threadshare/antigravity-model-watchdog) - Native Go MCP App radar dashboard and opt-in guard that monitors thinking token vitality, >64K cold context, backend model variants and blind edits in Antigravity (`CLI` `IDE`).
 
 ## Known CLI problems
 
