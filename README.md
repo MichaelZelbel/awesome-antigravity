@@ -179,6 +179,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [antigravity-resets.com](https://antigravity-resets.com/) - Tracks public Antigravity quota-reset announcements and sends alerts. Hosted.
 - [yehancha/antigravity-limit-notifier](https://github.com/yehancha/antigravity-limit-notifier) - Warns when Antigravity quota use is ahead of an even pace (`CLI`).
 - [GeminiReset.net](https://www.geminireset.net/) - Tracks public Antigravity quota-reset announcements. Hosted.
+- [theagentplane/tokenops](https://github.com/theagentplane/tokenops/tree/main/integrations/antigravity) - Plugin that reads your local Antigravity chats and names the prompts that used the most tokens, why and what to change, with no model call. Opt-in hooks hold the first message after a break that would resend the whole chat uncached (`CLI` `IDE`).
 
 ## Safety
 
