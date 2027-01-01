@@ -136,6 +136,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain) - Uses an Obsidian vault as long-term agent memory for notes and people profiles.
 - [makerY666/AgentGraph](https://github.com/makerY666/AgentGraph) - Tracks dependencies and test evidence in a local task graph.
 - [DomiAi2026/memory-cloud](https://github.com/DomiAi2026/memory-cloud) - Shares memory across coding agents and devices. Hosted, paid, needs a Memory Cloud account (`CLI`).
+- [threadshare/antigravity-context-hygiene](https://github.com/threadshare/antigravity-context-hygiene) - MCP App that inspects the startup system prompt sent to Antigravity, bundles multi-skill suites, scopes skills per workspace via `.agents/skills.json` and puts idle skills and MCP servers to sleep with one-click undo.
 
 ## Code intelligence
 
