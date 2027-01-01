@@ -218,6 +218,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 
 ## Fixes and quality of life
 
+- [Project AGY](https://github.com/Jaraxit/project-agy) - Adds offline voice control, visual Windows desktop automation via MCP, a live agent console and an Android companion to Antigravity (`CLI`).
 - [FutureisinPast/antigravity-conversation-fix](https://github.com/FutureisinPast/antigravity-conversation-fix) - Repairs missing and out-of-order conversation history (`IDE`).
 - [PeonPing/peon-ping](https://github.com/PeonPing/peon-ping) - A Warcraft peon tells you when the agent is done, so you can stop watching the terminal.
 - [tycefaus181-tech/clipboard-file-paste](https://github.com/tycefaus181-tech/clipboard-file-paste) - On Windows, copy files or folders in File Explorer and paste them into the Antigravity chat as `@file` references (`IDE`).
