@@ -189,6 +189,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [0xheycat/prodseal](https://github.com/0xheycat/prodseal) - Checks an Antigravity project for production risks and supplies a hardening skill (`CLI`, `IDE`).
 - [SimplibotAI/mario-plugin](https://github.com/SimplibotAI/mario-plugin) - Tells the agent about breaches and flaws in the services and packages a project uses. Hosted, needs a Mario Radar account (`CLI`).
 - [95xp4qk8y5-code/axivault-mcp-toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) - Checks bytecode, MCP tools and packages for security risks. Optional hosted Web3 service is pay-as-you-go (`CLI`).
+- [asabadyr/gemini-mpm](https://github.com/asabadyr/gemini-mpm) - Blocks destructive shell/Git commands with native PreToolUse/Stop hooks, pairs makers with read-only critics, routes models dynamically, and adds a live subagent/ETA side panel (`CLI`, `IDE`).
 
 ## Running several agents
 
