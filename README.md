@@ -235,6 +235,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [chenshi723/hachineo](https://github.com/chenshi723/hachineo) - Runs the Antigravity CLI on Android phones and tablets (`CLI`).
 - [Vort3x-k/agy-stickers](https://github.com/Vort3x-k/agy-stickers) - Adds meme and GIF conversations to Antigravity chat.
 - [shitou2226/antigravity-sync](https://github.com/shitou2226/antigravity-sync) - Matches Simplified Chinese resources to Antigravity on Windows and updates selected plugins.
+- [dellanio/antigravity-pink-shoal](https://github.com/dellanio/antigravity-pink-shoal) - Adds an animated pink shoal of fish and a dark magenta palette to Antigravity Home and Chat.
 - [dellanio/antigravity-spacetime](https://github.com/dellanio/antigravity-spacetime) - Adds animated space-themed wallpapers to Antigravity Home and Chat.
 - [anbs01/antigravity-chat-share-image](https://github.com/anbs01/antigravity-chat-share-image) - Exports Antigravity conversations as image cards locally (`IDE`).
 - [ME262SSER/agy-lucid-studio](https://github.com/ME262SSER/agy-lucid-studio) - Adds wallpapers and a usage monitor to Antigravity 2.0.
