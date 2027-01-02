@@ -115,6 +115,7 @@ Antigravity loads skills from `.agents/skills/` in your workspace, one folder wi
 - [tubeagentkit/youtube-transcript-skills](https://github.com/tubeagentkit/youtube-transcript-skills) - Lets an agent get YouTube transcripts and search channels and playlists. Hosted, paid API, needs a GetYouTubeTranscript account.
 - [haryai-com/nano-banana-skill](https://github.com/haryai-com/nano-banana-skill) - Makes and edits images with Google's Nano Banana and shows the price beforehand. Hosted, paid, needs a HaryAI account (`CLI`).
 - [Aono255/agy-haqi](https://github.com/Aono255/agy-haqi) - Gives Antigravity a critical review mode and a blind design reviewer.
+- [filefeed/filefeed-mcp](https://github.com/filefeed/filefeed-mcp) - Lets Antigravity create SFTP logins for your clients and read and share the files they send. Hosted, closed source, needs a FileFeed account, paid beyond one login (`CLI`).
 
 ## Spec-driven development
 
